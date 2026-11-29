@@ -1,0 +1,64 @@
+# Reconstruit toutes les donnees de la ligne H (voies, signaux, aiguillages, relief, photos, batiments)
+# puis publie le resultat sur GitHub Pages. Lancement : chaque 1er du mois, ou bouton "Run workflow".
+name: Construire les donnees de la ligne H
+
+on:
+  schedule:
+    - cron: "0 3 1 * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Retelecharger OSM et SNCF (sinon : cache du mois)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: construire
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Bibliotheques Python
+        run: pip install numpy scipy pillow shapely
+
+      - name: Cache des telechargements (altitudes, relief, batiments)
+        uses: actions/cache@v4
+        with:
+          path: outils/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+
+      - name: Construire
+        working-directory: outils
+        env:
+          LIGNEH_SITE: ${{ github.workspace }}
+          LIGNEH_DATA: ${{ github.workspace }}/donnees
+          PYTHONIOENCODING: utf-8
+        run: |
+          # chaque mois : nouvelles donnees OSM / SNCF (copie de secours si serveur indisponible) et IGN
+          rm -rf raw/terrain raw/batiments
+          python construire_tout.py ${{ (github.event_name == 'schedule' || inputs.force) && '--force' || '' }}
+
+      - name: Publier
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A hauteurs photos batiments donnees terrain.json index.html .nojekyll outils/raw
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "Donnees de la ligne H mises a jour ($(date -u +%Y-%m-%d))"
+            git push
+          fi

@@ -1,0 +1,1756 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T21:01:21Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 57827506,
+  "lat": 48.9728942,
+  "lon": 2.3068825,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Enghien-les-Bains",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "11.363",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 57836761,
+  "lat": 48.9669951,
+  "lon": 2.3155638,
+  "tags": {
+    "STIF:zone": "4",
+    "level": "1",
+    "local_ref": "1",
+    "name": "La Barre - Ormesson",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 90704974,
+  "lat": 49.0790828,
+  "lon": 2.3502159,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Villaines",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 381441477,
+  "lat": 49.2033571,
+  "lon": 2.3763038,
+  "tags": {
+    "local_ref": "1",
+    "name": "Précy-sur-Oise",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "57.325",
+    "source": "BDOrtho IGN",
+    "train": "yes",
+    "uic_ref": "8727641",
+    "wikidata": "Q2247293",
+    "wikipedia": "fr:Gare de Précy-sur-Oise"
+  }
+},
+{
+  "type": "node",
+  "id": 395218248,
+  "lat": 49.0074314,
+  "lon": 2.1976429,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Montigny-Beauchamp",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "20.315",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 415309665,
+  "lat": 49.1358833,
+  "lon": 2.2423006,
+  "tags": {
+    "local_ref": "1",
+    "name": "Champagne-sur-Oise",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "source": "BDOrtho IGN",
+    "train": "yes",
+    "uic_ref": "8727651",
+    "wikidata": "Q2323276",
+    "wikipedia": "fr:Gare de Champagne-sur-Oise"
+  }
+},
+{
+  "type": "node",
+  "id": 415313403,
+  "lat": 49.1163744,
+  "lon": 2.3678895,
+  "tags": {
+    "STIF:zone": "5",
+    "local_ref": "U",
+    "name": "Viarmes",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "uic_ref": "8727656"
+  }
+},
+{
+  "type": "node",
+  "id": 415556452,
+  "lat": 49.0918440,
+  "lon": 2.2021836,
+  "tags": {
+    "local_ref": "1",
+    "name": "Valmondois",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "36.806",
+    "train": "yes",
+    "uic_ref": "8727653",
+    "wikidata": "Q374739",
+    "wikipedia": "fr:Gare de Valmondois"
+  }
+},
+{
+  "type": "node",
+  "id": 420892916,
+  "lat": 49.2639558,
+  "lon": 2.4684835,
+  "tags": {
+    "local_ref": "7",
+    "name": "Creil",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "50.253",
+    "ref:FR:SNCF_Reseau:GAIA": "29018916-dfbc-11e3-a2ff-01a464e0362d",
+    "source": "BDOrtho IGN;SNCF Réseau",
+    "train": "yes",
+    "uic_ref": "8727600"
+  }
+},
+{
+  "type": "node",
+  "id": 593782413,
+  "lat": 49.1151322,
+  "lon": 2.2101089,
+  "tags": {
+    "local_ref": "1",
+    "name": "L'Isle-Adam - Parmain",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1095316430,
+  "lat": 48.9351503,
+  "lon": 2.3451441,
+  "tags": {
+    "level": "1",
+    "local_ref": "7",
+    "name": "Saint-Denis - L'Île-Saint-Denis",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1095316576,
+  "lat": 48.9351749,
+  "lon": 2.3453767,
+  "tags": {
+    "description": "Arrêt des trains courts",
+    "level": "1",
+    "local_ref": "4",
+    "name": "Saint-Denis - L'Île-Saint-Denis",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409909,
+  "lat": 48.9351564,
+  "lon": 2.3452016,
+  "tags": {
+    "level": "1",
+    "local_ref": "6",
+    "name": "Saint-Denis - L'Île-Saint-Denis",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954667,
+  "lat": 49.0589533,
+  "lon": 2.1918117,
+  "tags": {
+    "local_ref": "1",
+    "name": "Méry-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1435118621,
+  "lat": 49.0986822,
+  "lon": 2.3614639,
+  "tags": {
+    "local_ref": "1",
+    "name": "Belloy - Saint-Martin",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1435122527,
+  "lat": 49.1190172,
+  "lon": 2.4001392,
+  "tags": {
+    "local_ref": "U",
+    "name": "Seugy",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "uic_ref": "8727203"
+  }
+},
+{
+  "type": "node",
+  "id": 1666525991,
+  "lat": 49.0340377,
+  "lon": 2.1282708,
+  "tags": {
+    "level": "-1",
+    "local_ref": "2",
+    "name": "Saint-Ouen-l'Aumône Liesse",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "26.320",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2009797393,
+  "lat": 49.0690726,
+  "lon": 2.1409624,
+  "tags": {
+    "local_ref": "2",
+    "name": "Chaponval",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2009797494,
+  "lat": 49.0704398,
+  "lon": 2.1753111,
+  "tags": {
+    "local_ref": "2",
+    "name": "Auvers-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2009797498,
+  "lat": 49.0704699,
+  "lon": 2.1752851,
+  "tags": {
+    "local_ref": "1",
+    "name": "Auvers-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637168,
+  "lat": 49.0452307,
+  "lon": 2.1050054,
+  "tags": {
+    "level": "1",
+    "local_ref": "1",
+    "name": "Saint-Ouen-l'Aumône",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway:position:exact": "28.550",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637375,
+  "lat": 49.0546740,
+  "lon": 2.1223770,
+  "tags": {
+    "local_ref": "2",
+    "name": "Épluches",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637532,
+  "lat": 49.0555480,
+  "lon": 2.1231950,
+  "tags": {
+    "local_ref": "1",
+    "name": "Épluches",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638136,
+  "lat": 49.0603558,
+  "lon": 2.1306485,
+  "tags": {
+    "local_ref": "2",
+    "name": "Pont Petit",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638137,
+  "lat": 49.0603750,
+  "lon": 2.1306100,
+  "tags": {
+    "local_ref": "1",
+    "name": "Pont Petit",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2089203348,
+  "lat": 49.2033274,
+  "lon": 2.3763230,
+  "tags": {
+    "local_ref": "2",
+    "name": "Précy-sur-Oise",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "57.325",
+    "source": "BDOrtho IGN",
+    "train": "yes",
+    "uic_ref": "8727641",
+    "wikidata": "Q2247293",
+    "wikipedia": "fr:Gare de Précy-sur-Oise"
+  }
+},
+{
+  "type": "node",
+  "id": 2089210549,
+  "lat": 49.1671387,
+  "lon": 2.3625750,
+  "tags": {
+    "local_ref": "2",
+    "name": "Boran-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "52.829",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513087,
+  "lat": 49.1551896,
+  "lon": 2.3259674,
+  "tags": {
+    "local_ref": "2",
+    "name": "Bruyères-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2354218104,
+  "lat": 49.0194000,
+  "lon": 2.1536240,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Pierrelaye",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "23.810",
+    "ref": "Voie 1",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2354218108,
+  "lat": 49.0194375,
+  "lon": 2.1536033,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Pierrelaye",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "23.810",
+    "ref": "Voie 2",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904577,
+  "lat": 48.9806231,
+  "lon": 2.2722160,
+  "tags": {
+    "local_ref": "3",
+    "name": "Ermont - Eaubonne",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "14.174",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904581,
+  "lat": 48.9806500,
+  "lon": 2.2723300,
+  "tags": {
+    "local_ref": "4",
+    "name": "Ermont - Eaubonne",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "14.174",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904601,
+  "lat": 48.9807460,
+  "lon": 2.2722453,
+  "tags": {
+    "local_ref": "5",
+    "name": "Ermont - Eaubonne",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265106,
+  "lat": 48.9851532,
+  "lon": 2.2570026,
+  "tags": {
+    "level": "1",
+    "local_ref": "1",
+    "name": "Cernay",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "15.372",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265107,
+  "lat": 48.9851833,
+  "lon": 2.2570229,
+  "tags": {
+    "level": "1",
+    "local_ref": "2",
+    "name": "Cernay",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "15.372",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265108,
+  "lat": 48.9933806,
+  "lon": 2.2351114,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Franconville – Le Plessis-Bouchard",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265109,
+  "lat": 48.9934109,
+  "lon": 2.2351398,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Franconville – Le Plessis-Bouchard",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "17.200",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265110,
+  "lat": 49.0073193,
+  "lon": 2.1975600,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Montigny-Beauchamp",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "20.315",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2504487307,
+  "lat": 48.8808761,
+  "lon": 2.3574556,
+  "tags": {
+    "level": "0",
+    "local_ref": "36",
+    "name": "Paris Gare du Nord - Voie 36",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2507487865,
+  "lat": 48.9568251,
+  "lon": 2.3300220,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Épinay - Villetaneuse",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914217,
+  "lat": 49.1149305,
+  "lon": 2.2880214,
+  "tags": {
+    "local_ref": "1",
+    "name": "Presles - Courcelles",
+    "network": "Trnsilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2515585994,
+  "lat": 48.9836906,
+  "lon": 2.3523274,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Groslay",
+    "network": "Transilien",
+    "operator": "SNCF Réseau",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2515586154,
+  "lat": 48.9954985,
+  "lon": 2.3685594,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Sarcelles - Saint-Brice",
+    "network": "Transilien",
+    "operator": "SNCF Réseau",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2515586368,
+  "lat": 49.0224425,
+  "lon": 2.3633230,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Écouen - Ézanville",
+    "network": "Transilien",
+    "operator": "SNCF Réseau",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2618364687,
+  "lat": 48.9767016,
+  "lon": 2.3396447,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Deuil - Montmagny",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2618364690,
+  "lat": 48.9752936,
+  "lon": 2.3371791,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Deuil - Montmagny",
+    "network": "Transilien",
+    "operator": "SNCF Réseau",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2711131646,
+  "lat": 49.1364925,
+  "lon": 2.2442365,
+  "tags": {
+    "local_ref": "2",
+    "name": "Champagne-sur-Oise",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "source": "BDOrtho IGN",
+    "train": "yes",
+    "uic_ref": "8727651",
+    "wikidata": "Q2323276",
+    "wikipedia": "fr:Gare de Champagne-sur-Oise"
+  }
+},
+{
+  "type": "node",
+  "id": 3479044256,
+  "lat": 49.0340210,
+  "lon": 2.1282269,
+  "tags": {
+    "level": "-1",
+    "local_ref": "1",
+    "name": "Saint-Ouen-l'Aumône Liesse",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "26.320",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3571559293,
+  "lat": 49.0252492,
+  "lon": 2.2216505,
+  "tags": {
+    "STIF:zone": "4",
+    "local_ref": "1",
+    "name": "Taverny",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4004931024,
+  "lat": 49.1146502,
+  "lon": 2.2100168,
+  "tags": {
+    "local_ref": "2",
+    "name": "L'Isle-Adam - Parmain",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4004944894,
+  "lat": 49.0918293,
+  "lon": 2.2022297,
+  "tags": {
+    "local_ref": "2",
+    "name": "Valmondois",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "36.806",
+    "train": "yes",
+    "uic_ref": "8727653",
+    "wikidata": "Q374739",
+    "wikipedia": "fr:Gare de Valmondois"
+  }
+},
+{
+  "type": "node",
+  "id": 4163634843,
+  "lat": 48.9729097,
+  "lon": 2.3069166,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Enghien-les-Bains",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "11.363",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164596,
+  "lat": 49.0155443,
+  "lon": 2.2425639,
+  "tags": {
+    "level": "0",
+    "local_ref": "2;M",
+    "name": "Saint-Leu-la-Forêt",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4391712622,
+  "lat": 49.0358070,
+  "lon": 2.2098019,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Bessancourt",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4391712670,
+  "lat": 49.0450015,
+  "lon": 2.1971620,
+  "tags": {
+    "local_ref": "2",
+    "name": "Frépillon",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4391747739,
+  "lat": 49.0574442,
+  "lon": 2.1908826,
+  "tags": {
+    "local_ref": "2",
+    "name": "Méry-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4948878474,
+  "lat": 49.0468933,
+  "lon": 2.0959848,
+  "tags": {
+    "level": "0",
+    "local_ref": "11",
+    "name": "Pontoise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4948878475,
+  "lat": 49.0469548,
+  "lon": 2.0952684,
+  "tags": {
+    "level": "0",
+    "local_ref": "12",
+    "name": "Pontoise",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4948878476,
+  "lat": 49.0469114,
+  "lon": 2.0952502,
+  "tags": {
+    "level": "0",
+    "local_ref": "13",
+    "name": "Pontoise",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5123966359,
+  "lat": 49.0460786,
+  "lon": 2.3225517,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Bouffémont - Moisselles",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5124781673,
+  "lat": 48.9850353,
+  "lon": 2.3546774,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Groslay",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5241721212,
+  "lat": 49.0238990,
+  "lon": 2.3609377,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Écouen - Ézanville",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5241721213,
+  "lat": 49.0332735,
+  "lon": 2.3352751,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Domont",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5241721214,
+  "lat": 49.0326699,
+  "lon": 2.3383618,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Domont",
+    "network": "Transilien",
+    "operator": "SNCF Réseau",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5258544306,
+  "lat": 48.9656098,
+  "lon": 2.3176694,
+  "tags": {
+    "level": "1",
+    "local_ref": "2",
+    "name": "La Barre - Ormesson",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5258602927,
+  "lat": 48.9807691,
+  "lon": 2.2724247,
+  "tags": {
+    "local_ref": "6",
+    "name": "Ermont - Eaubonne",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656567,
+  "lat": 48.9797224,
+  "lon": 2.2916358,
+  "tags": {
+    "level": "1",
+    "local_ref": "2",
+    "name": "Champ de Courses d'Enghien",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5259960359,
+  "lat": 48.9351696,
+  "lon": 2.3453272,
+  "tags": {
+    "description": "Arrêt des trains courts",
+    "level": "1",
+    "local_ref": "5",
+    "name": "Saint-Denis - L'Île-Saint-Denis",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 5272502279,
+  "lat": 49.0453147,
+  "lon": 2.1050090,
+  "tags": {
+    "level": "1",
+    "local_ref": "2",
+    "name": "Saint-Ouen-l'Aumône",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "28.550",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5272502280,
+  "lat": 49.0453487,
+  "lon": 2.1050090,
+  "tags": {
+    "level": "1",
+    "local_ref": "c",
+    "name": "Saint-Ouen-l'Aumône",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "28.550",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5632620144,
+  "lat": 48.9574402,
+  "lon": 2.3294290,
+  "tags": {
+    "level": "0",
+    "local_ref": "4",
+    "name": "Épinay - Villetaneuse",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5632620146,
+  "lat": 48.9582941,
+  "lon": 2.3281302,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Épinay - Villetaneuse",
+    "network": "Translien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5632620147,
+  "lat": 48.9587985,
+  "lon": 2.3274117,
+  "tags": {
+    "level": "0",
+    "local_ref": "3",
+    "name": "Épinay-Villetaneuse",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5632794627,
+  "lat": 48.9971370,
+  "lon": 2.3687405,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Sarcelles - Saint-Brice",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5632794628,
+  "lat": 48.9971540,
+  "lon": 2.3688859,
+  "tags": {
+    "bicycle": "yes",
+    "level": "0",
+    "local_ref": "M",
+    "name": "Sarcelles - Saint-Brice",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5820157158,
+  "lat": 49.1482000,
+  "lon": 2.2788115,
+  "tags": {
+    "level": "0",
+    "local_ref": "3",
+    "name": "Persan - Beaumont",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 5820172454,
+  "lat": 49.1477191,
+  "lon": 2.2785646,
+  "tags": {
+    "level": "0",
+    "local_ref": "10",
+    "name": "Persan - Beaumont",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5820172455,
+  "lat": 49.1477916,
+  "lon": 2.2785144,
+  "tags": {
+    "level": "0",
+    "local_ref": "8",
+    "name": "Persan - Beaumont",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5820172456,
+  "lat": 49.1478235,
+  "lon": 2.2784987,
+  "tags": {
+    "level": "0",
+    "local_ref": "6",
+    "name": "Persan - Beaumont",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5820172457,
+  "lat": 49.1470484,
+  "lon": 2.2758555,
+  "tags": {
+    "level": "0",
+    "local_ref": "4",
+    "name": "Persan - Beaumont",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6605516979,
+  "lat": 49.1671535,
+  "lon": 2.3625321,
+  "tags": {
+    "local_ref": "1",
+    "name": "Boran-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "52.829",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8192013886,
+  "lat": 49.0445856,
+  "lon": 2.3231685,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Bouffémont - Moisselles",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8192013887,
+  "lat": 49.0664100,
+  "lon": 2.3231083,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Montsoult - Maffliers",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8192013888,
+  "lat": 49.0663737,
+  "lon": 2.3231453,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Montsoult - Maffliers",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8192013914,
+  "lat": 49.1129033,
+  "lon": 2.2877680,
+  "tags": {
+    "local_ref": "2",
+    "name": "Presles - Courcelles",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8192130296,
+  "lat": 49.1322885,
+  "lon": 2.2812888,
+  "tags": {
+    "local_ref": "2",
+    "name": "Nointel - Mours",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8192130297,
+  "lat": 49.1332920,
+  "lon": 2.2787122,
+  "tags": {
+    "local_ref": "1",
+    "name": "Nointel - Mours",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8194328389,
+  "lat": 49.0976641,
+  "lon": 2.3608193,
+  "tags": {
+    "local_ref": "2",
+    "name": "Belloy - Saint-Martin",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8194355859,
+  "lat": 49.1173110,
+  "lon": 2.4206521,
+  "tags": {
+    "local_ref": "2",
+    "name": "Luzarches",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9161414835,
+  "lat": 49.2140726,
+  "lon": 2.4176992,
+  "tags": {
+    "local_ref": "1",
+    "name": "Saint-Leu-d'Esserent",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "60.589",
+    "source": "BDOrtho IGN",
+    "train": "yes",
+    "uic_ref": "8727640"
+  }
+},
+{
+  "type": "node",
+  "id": 9161414836,
+  "lat": 49.2140462,
+  "lon": 2.4177282,
+  "tags": {
+    "local_ref": "2",
+    "name": "Saint-Leu-d'Esserent",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "railway:position:exact": "60.589",
+    "source": "BDOrtho IGN",
+    "train": "yes",
+    "uic_ref": "8727640"
+  }
+},
+{
+  "type": "node",
+  "id": 9355540811,
+  "lat": 48.8810180,
+  "lon": 2.3567571,
+  "tags": {
+    "level": "0",
+    "local_ref": "30",
+    "name": "Paris Gare du Nord - Voie 30",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9355540812,
+  "lat": 48.8809787,
+  "lon": 2.3569547,
+  "tags": {
+    "level": "0",
+    "local_ref": "31",
+    "name": "Paris Gare du Nord - Voie 31",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9992329094,
+  "lat": 49.0252762,
+  "lon": 2.2216800,
+  "tags": {
+    "local_ref": "2",
+    "name": "Taverny",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9993252206,
+  "lat": 49.0218442,
+  "lon": 2.2291885,
+  "tags": {
+    "local_ref": "1",
+    "name": "Vaucelles",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9993252207,
+  "lat": 49.0218706,
+  "lon": 2.2292151,
+  "tags": {
+    "local_ref": "2",
+    "name": "Vaucelles",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9995212289,
+  "lat": 49.0357887,
+  "lon": 2.2097651,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Bessancourt",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10024567340,
+  "lat": 48.9963609,
+  "lon": 2.2594904,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Gros Noyer - Saint-Prix",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10024567341,
+  "lat": 48.9963486,
+  "lon": 2.2594465,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Gros Noyer - Saint-Prix",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10027042507,
+  "lat": 49.0154644,
+  "lon": 2.2424367,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Saint-Leu-la-Forêt",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10047409421,
+  "lat": 48.9899564,
+  "lon": 2.2633796,
+  "tags": {
+    "level": "0",
+    "local_ref": "1",
+    "name": "Ermont Halte",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10047409422,
+  "lat": 48.9899613,
+  "lon": 2.2634273,
+  "tags": {
+    "level": "0",
+    "local_ref": "2",
+    "name": "Ermont Halte",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10058221596,
+  "lat": 49.0662826,
+  "lon": 2.3232581,
+  "tags": {
+    "level": "0",
+    "local_ref": "4",
+    "name": "Montsoult - Maffliers",
+    "network": "Transilien",
+    "operator": "SNCF Gares & Connexions",
+    "operator:wikidata": "Q3098278",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10058564752,
+  "lat": 48.9796743,
+  "lon": 2.2912345,
+  "tags": {
+    "level": "1",
+    "local_ref": "1",
+    "name": "Champ de Courses d'Enghien",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10079384282,
+  "lat": 49.0694262,
+  "lon": 2.1421137,
+  "tags": {
+    "local_ref": "1",
+    "name": "Chaponval",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10089214776,
+  "lat": 49.1552243,
+  "lon": 2.3259654,
+  "tags": {
+    "local_ref": "1",
+    "name": "Bruyères-sur-Oise",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10095794488,
+  "lat": 49.0775360,
+  "lon": 2.2053498,
+  "tags": {
+    "local_ref": "2",
+    "name": "Mériel",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10095807922,
+  "lat": 49.0777848,
+  "lon": 2.2054882,
+  "tags": {
+    "local_ref": "1",
+    "name": "Mériel",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10108329375,
+  "lat": 49.0461928,
+  "lon": 2.1969957,
+  "tags": {
+    "local_ref": "1",
+    "name": "Frépillon",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11516968176,
+  "lat": 49.0155253,
+  "lon": 2.2425205,
+  "tags": {
+    "level": "0",
+    "local_ref": "M",
+    "name": "Saint-Leu-la-Forêt",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+}
+
+  ]
+}

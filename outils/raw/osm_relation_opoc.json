@@ -1,0 +1,566 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-28T22:05:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 7747971,
+  "members": [
+    {
+      "type": "node",
+      "ref": 2504487307,
+      "role": "stop_entry_only"
+    },
+    {
+      "type": "node",
+      "ref": 1095409909,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 5632620146,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 57836761,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 57827506,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 10058564752,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 2354904577,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 2362265106,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 2362265108,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 2362265110,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 2354218104,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 3479044256,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 2011637168,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 4948878476,
+      "role": "stop_exit_only"
+    },
+    {
+      "type": "relation",
+      "ref": 12717559,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 1238391172,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 243009026,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 110558999,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 540448147,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 112596578,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 256524667,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1427280048,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 112600370,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1525681957,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 221426887,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 539854980,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 586412592,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 586412589,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 283882526,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 283882533,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 283882532,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 177390407,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 177577263,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 586412595,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 177806424,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 178150583,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 584194042,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 584194035,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 94252172,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1566725615,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 107843372,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 541964751,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 541964747,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 107843397,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 981355484,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409151663,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1409151664,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 547310467,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 265587365,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 265587361,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 265587368,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 265587364,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1524491912,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 243323337,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 725188453,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 725188452,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 243323341,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 527086033,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 527086032,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 527086037,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 35465371,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 35465381,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 25064025,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 543989212,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1566739649,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 35570464,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 35570463,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 981319956,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 981319955,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 27923105,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 27923104,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226747166,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1238848319,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 544000997,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1238848318,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226734916,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226734918,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1568446802,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226734917,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 544005389,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 544005387,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226734926,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 544006160,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226734919,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226734922,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 227565435,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 256150176,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 231370028,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226656757,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226656761,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 981147201,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 981147200,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481217597,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 190522103,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 190522116,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 644956779,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 980980995,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 980980994,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1571893400,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 190522136,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1239462854,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 544327844,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 41523581,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 121498482,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 226832734,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "#7B4339",
+    "colour:text": "brown",
+    "description": "Itinéraire de mission OPOC sur la ligne H du réseau Transilien, dessert toutes les gares du parcours entre Paris Gare du Nord et Pontoise.",
+    "from": "Gare du Nord",
+    "name": "Transilien H (OPOC) : Gare du Nord → Pontoise omnibus",
+    "network": "Transilien",
+    "network:wikidata": "Q389554",
+    "network:wikipedia": "fr:Transilien",
+    "operator": "SNCF Voyageurs",
+    "operator:wikidata": "Q93090957",
+    "operator:wikipedia": "fr:SNCF Voyageurs",
+    "public_transport:version": "2",
+    "ref": "H",
+    "route": "train",
+    "service": "regional",
+    "to": "Pontoise",
+    "type": "route",
+    "via": "Saint-Denis;Épinay - Villetaneuse;La Barre - Ormesson;Enghien-les-Bains;Champ de courses d'Enghien;Ermont - Eaubonne;Cernay;Franconville - Le Plessis-Bouchard;Montigny - Beauchamp;Pierrelaye;Saint-Ouen-l'Aumône-Liesse;Saint-Ouen-l'Aumône",
+    "website": "https://www.transilien.com/lignes/rer-trains/ligne-H",
+    "wikidata": "Q93386",
+    "wikipedia": "fr:Ligne H du Transilien"
+  }
+}
+
+  ]
+}

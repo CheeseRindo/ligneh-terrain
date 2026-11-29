@@ -1,0 +1,6142 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 90700758,
+  "lat": 49.0167354,
+  "lon": 2.2405035,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "18.905",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 90704883,
+  "lat": 48.9937406,
+  "lon": 2.3676064,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.493",
+    "railway:ref": "1a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 132540107,
+  "lat": 48.8874071,
+  "lon": 2.3575100,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.745",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "140a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 186715634,
+  "lat": 49.0870688,
+  "lon": 2.2011034,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.770",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 186715636,
+  "lat": 49.0896411,
+  "lon": 2.2011051,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.067",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260756103,
+  "lat": 48.8968062,
+  "lon": 2.3547127,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "1.815",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3396b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260815883,
+  "lat": 49.1462457,
+  "lon": 2.2737975,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260816853,
+  "lat": 49.1463855,
+  "lon": 2.2741401,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 260816858,
+  "lat": 49.1454083,
+  "lon": 2.2709091,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "35.897",
+    "railway:ref": "95",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 260816860,
+  "lat": 49.1454343,
+  "lon": 2.2708796,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "35.897",
+    "railway:ref": "96",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 260816886,
+  "lat": 49.1465526,
+  "lon": 2.2747125,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.666",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260816889,
+  "lat": 49.1460901,
+  "lon": 2.2729776,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.528",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260817153,
+  "lat": 49.1462274,
+  "lon": 2.2733826,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260817475,
+  "lat": 49.1459890,
+  "lon": 2.2725574,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.480",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 260817661,
+  "lat": 49.1487686,
+  "lon": 2.2811476,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "36.695",
+    "ref": "12",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 260817662,
+  "lat": 49.1486216,
+  "lon": 2.2806314,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.159",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 327627043,
+  "lat": 48.8852244,
+  "lon": 2.3579415,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.516",
+    "ref": "3026a"
+  }
+},
+{
+  "type": "node",
+  "id": 369825789,
+  "lat": 48.9988027,
+  "lon": 2.3688435,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "15.073",
+    "railway:ref": "5",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 382026524,
+  "lat": 49.1499376,
+  "lon": 2.2844517,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.465",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 382026848,
+  "lat": 49.1494431,
+  "lon": 2.2828181,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.338",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 415923399,
+  "lat": 48.9592019,
+  "lon": 2.3268817,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "9.203",
+    "railway:switch:electric": "yes",
+    "ref": "1275a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 415923815,
+  "lat": 48.9593577,
+  "lon": 2.3268720,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "9.219",
+    "railway:switch:electric": "yes",
+    "ref": "1276a",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 420892865,
+  "lat": 49.2618288,
+  "lon": 2.4664120,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip",
+    "source": "cadastre-dgi-fr source : Direction Générale des Impôts - Cadastre. Mise à jour : 2009"
+  }
+},
+{
+  "type": "node",
+  "id": 420892877,
+  "lat": 49.2572481,
+  "lon": 2.4612387,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.352",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 420892880,
+  "lat": 49.2560451,
+  "lon": 2.4598399,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "66.234",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 420892924,
+  "lat": 49.2617902,
+  "lon": 2.4662185,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.941",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 420892926,
+  "lat": 49.2615785,
+  "lon": 2.4659840,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "50.613",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 420893012,
+  "lat": 49.2632745,
+  "lon": 2.4675507,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "50.381",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 420893016,
+  "lat": 49.2624845,
+  "lon": 2.4669773,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "50.002",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095316411,
+  "lat": 48.9316813,
+  "lon": 2.3459928,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095316620,
+  "lat": 48.9302141,
+  "lon": 2.3466761,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.571",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1222a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095316642,
+  "lat": 48.9300799,
+  "lon": 2.3467113,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.560",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1211b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095316655,
+  "lat": 48.9362651,
+  "lon": 2.3450256,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409694,
+  "lat": 48.9290928,
+  "lon": 2.3469118,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.446",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1226b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409733,
+  "lat": 48.9303705,
+  "lon": 2.3465299,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.590",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1213a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409743,
+  "lat": 48.9302368,
+  "lon": 2.3467345,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "yes",
+    "railway:position:exact": "5.574",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1220b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409748,
+  "lat": 48.9371727,
+  "lon": 2.3449112,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409794,
+  "lat": 48.9327634,
+  "lon": 2.3458102,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409837,
+  "lat": 48.9302371,
+  "lon": 2.3465641,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.578",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1215b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409868,
+  "lat": 48.9288572,
+  "lon": 2.3468492,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.415",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1215a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1095409954,
+  "lat": 48.9317736,
+  "lon": 2.3460899,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1213b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1215744189,
+  "lat": 49.0462584,
+  "lon": 2.0984759,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.163",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1215744242,
+  "lat": 49.0464661,
+  "lon": 2.0974231,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.248",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1215744313,
+  "lat": 49.0462186,
+  "lon": 2.0984510,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.163",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1215744319,
+  "lat": 49.0463614,
+  "lon": 2.0979459,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238653926,
+  "lat": 48.9387946,
+  "lon": 2.3444007,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.544",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238653934,
+  "lat": 48.9392138,
+  "lon": 2.3445985,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.585",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238653942,
+  "lat": 48.9387835,
+  "lon": 2.3445456,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.555",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238653985,
+  "lat": 48.9402102,
+  "lon": 2.3442028,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654053,
+  "lat": 48.9395458,
+  "lon": 2.3443431,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.642",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654204,
+  "lat": 48.9381221,
+  "lon": 2.3447794,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.462",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654288,
+  "lat": 48.9385354,
+  "lon": 2.3448244,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.525",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654307,
+  "lat": 48.9395933,
+  "lon": 2.3443831,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654320,
+  "lat": 48.9387052,
+  "lon": 2.3445662,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.534",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654423,
+  "lat": 48.9384142,
+  "lon": 2.3446422,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.502",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654516,
+  "lat": 48.9397741,
+  "lon": 2.3443254,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654591,
+  "lat": 48.9379475,
+  "lon": 2.3447073,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.441",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654597,
+  "lat": 48.9402423,
+  "lon": 2.3440290,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.729",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1238654621,
+  "lat": 48.9401197,
+  "lon": 2.3443573,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.701",
+    "ref": "1284a",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312125,
+  "lat": 48.8861394,
+  "lon": 2.3579267,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.620",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3231b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312129,
+  "lat": 48.8835008,
+  "lon": 2.3576842,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3232a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312154,
+  "lat": 48.8859745,
+  "lon": 2.3577260,
+  "tags": {
+    "name": "x3261",
+    "railway": "railway_crossing",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312165,
+  "lat": 48.8846243,
+  "lon": 2.3581197,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3220b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312168,
+  "lat": 48.8865241,
+  "lon": 2.3577434,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.650",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3262",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312199,
+  "lat": 48.8840942,
+  "lon": 2.3579840,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3221a"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312399,
+  "lat": 48.8830424,
+  "lon": 2.3578772,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3230a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312533,
+  "lat": 48.8834968,
+  "lon": 2.3577422,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3236a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312667,
+  "lat": 48.8881450,
+  "lon": 2.3574122,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.830",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "142b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312779,
+  "lat": 48.8842667,
+  "lon": 2.3576511,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3252a"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312788,
+  "lat": 48.8844216,
+  "lon": 2.3578035,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3234a"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312819,
+  "lat": 48.8841672,
+  "lon": 2.3577307,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3236b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262312853,
+  "lat": 48.8841693,
+  "lon": 2.3577830,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3232b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313029,
+  "lat": 48.8844234,
+  "lon": 2.3578534,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3233a"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313103,
+  "lat": 48.8830468,
+  "lon": 2.3577676,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3227a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313153,
+  "lat": 48.8841728,
+  "lon": 2.3578492,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3230b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313155,
+  "lat": 48.8839460,
+  "lon": 2.3582361,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3220a"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313216,
+  "lat": 48.8860860,
+  "lon": 2.3576315,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "135",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313247,
+  "lat": 48.8846983,
+  "lon": 2.3575631,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "119",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313315,
+  "lat": 48.8874105,
+  "lon": 2.3575717,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.745",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "142a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313319,
+  "lat": 48.8867310,
+  "lon": 2.3580063,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3243a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313324,
+  "lat": 48.8877841,
+  "lon": 2.3576382,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3263b"
+  }
+},
+{
+  "type": "node",
+  "id": 1262313335,
+  "lat": 48.8833425,
+  "lon": 2.3578032,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3226a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1271410280,
+  "lat": 49.2613770,
+  "lon": 2.4659914,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1271410799,
+  "lat": 49.2611828,
+  "lon": 2.4657761,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.875",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1271411024,
+  "lat": 49.2624110,
+  "lon": 2.4671467,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "50.047",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1271411038,
+  "lat": 49.2621410,
+  "lon": 2.4666889,
+  "tags": {
+    "note": "pk 50.002 sur la ligne 272000 (Paris-Lille) ; 67.076 sur la ligne 329000 (Pierrelaye - Creil)",
+    "railway": "switch",
+    "railway:position:exact": "50.002;67.076",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1279432047,
+  "lat": 48.8842599,
+  "lon": 2.3575956,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3251a"
+  }
+},
+{
+  "type": "node",
+  "id": 1279458349,
+  "lat": 48.8848705,
+  "lon": 2.3576790,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3251b"
+  }
+},
+{
+  "type": "node",
+  "id": 1279458359,
+  "lat": 48.8848702,
+  "lon": 2.3576275,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3252b"
+  }
+},
+{
+  "type": "node",
+  "id": 1279458384,
+  "lat": 48.8847361,
+  "lon": 2.3580443,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3221b",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280170272,
+  "lat": 48.9423009,
+  "lon": 2.3429415,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.965",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280170302,
+  "lat": 48.9416355,
+  "lon": 2.3434082,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.880",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185607,
+  "lat": 48.9258780,
+  "lon": 2.3475157,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185671,
+  "lat": 48.9309557,
+  "lon": 2.3466958,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.655",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1016a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185678,
+  "lat": 48.9256894,
+  "lon": 2.3475832,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185686,
+  "lat": 48.9321584,
+  "lon": 2.3459553,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185707,
+  "lat": 48.9314841,
+  "lon": 2.3459973,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "no",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185715,
+  "lat": 48.9301558,
+  "lon": 2.3468492,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "yes",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "G",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185741,
+  "lat": 48.9251794,
+  "lon": 2.3478170,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1280185751,
+  "lat": 48.9294573,
+  "lon": 2.3470760,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "yes",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "H"
+  }
+},
+{
+  "type": "node",
+  "id": 1303098090,
+  "lat": 48.9203907,
+  "lon": 2.3495284,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "4.466",
+    "railway:switch:electric": "yes",
+    "ref": "4736",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1303098418,
+  "lat": 48.9245530,
+  "lon": 2.3480246,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1303098451,
+  "lat": 48.9250634,
+  "lon": 2.3478480,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1303098613,
+  "lat": 48.9148276,
+  "lon": 2.3509735,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "3.835",
+    "railway:switch:electric": "yes",
+    "ref": "4728a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1303098690,
+  "lat": 48.9157583,
+  "lon": 2.3503826,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1007a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1319118000,
+  "lat": 48.9292129,
+  "lon": 2.3470859,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.455",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1220a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1319118002,
+  "lat": 48.8938739,
+  "lon": 2.3561280,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3081b"
+  }
+},
+{
+  "type": "node",
+  "id": 1319118012,
+  "lat": 48.9309936,
+  "lon": 2.3465427,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.662",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1222b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1319118036,
+  "lat": 48.9293162,
+  "lon": 2.3469644,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.465",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1211a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1319118046,
+  "lat": 48.8956703,
+  "lon": 2.3549738,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3396a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1319155592,
+  "lat": 48.9207972,
+  "lon": 2.3494363,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "4.512",
+    "railway:switch:electric": "yes",
+    "ref": "4734b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1319613881,
+  "lat": 48.9131326,
+  "lon": 2.3510252,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3151a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1322330022,
+  "lat": 48.8931901,
+  "lon": 2.3565278,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3311b"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954389,
+  "lat": 49.0459618,
+  "lon": 2.0990178,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.112",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954391,
+  "lat": 49.0460028,
+  "lon": 2.0992058,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.100",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954396,
+  "lat": 49.0460365,
+  "lon": 2.0992173,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.101",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954407,
+  "lat": 49.0461900,
+  "lon": 2.0984356,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.160",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954417,
+  "lat": 49.0463676,
+  "lon": 2.0973592,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.248",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1359954425,
+  "lat": 49.0464004,
+  "lon": 2.0973731,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.248",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1359963864,
+  "lat": 49.0454080,
+  "lon": 2.1032423,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.801",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1398460346,
+  "lat": 49.0888403,
+  "lon": 2.2008344,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.960",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1398469803,
+  "lat": 49.0888475,
+  "lon": 2.2010418,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.973",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1398469830,
+  "lat": 49.0890866,
+  "lon": 2.2011461,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.990",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1435118452,
+  "lat": 49.0969074,
+  "lon": 2.3602440,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1435119031,
+  "lat": 49.1021546,
+  "lon": 2.3638624,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1435121793,
+  "lat": 49.1156873,
+  "lon": 2.4156423,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1623822892,
+  "lat": 48.9808392,
+  "lon": 2.2697309,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.291",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1623822893,
+  "lat": 48.9808847,
+  "lon": 2.2692121,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.327",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1685044703,
+  "lat": 49.2447139,
+  "lon": 2.4482052,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "64.760",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1685194268,
+  "lat": 49.2483457,
+  "lon": 2.4516145,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "65.187",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1685194279,
+  "lat": 49.2481474,
+  "lon": 2.4513758,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1685845091,
+  "lat": 49.2217634,
+  "lon": 2.4290143,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "three_way"
+  }
+},
+{
+  "type": "node",
+  "id": 1685845333,
+  "lat": 49.2283823,
+  "lon": 2.4335630,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1685849942,
+  "lat": 49.2302499,
+  "lon": 2.4348845,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "62.839",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1685849955,
+  "lat": 49.2306456,
+  "lon": 2.4355412,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1685849968,
+  "lat": 49.2306440,
+  "lon": 2.4352473,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 1685849976,
+  "lat": 49.2293172,
+  "lon": 2.4343470,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1685849988,
+  "lat": 49.2284175,
+  "lon": 2.4335956,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1685849996,
+  "lat": 49.2302009,
+  "lon": 2.4351318,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990133,
+  "lat": 48.8874042,
+  "lon": 2.3574395,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.745",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "146a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990136,
+  "lat": 48.8873239,
+  "lon": 2.3574512,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.742",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "127b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990151,
+  "lat": 48.8867254,
+  "lon": 2.3578377,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.670",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3240a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990156,
+  "lat": 48.8865773,
+  "lon": 2.3575326,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "127a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990161,
+  "lat": 48.8881424,
+  "lon": 2.3573289,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.830",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "144b"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990166,
+  "lat": 48.8875385,
+  "lon": 2.3578954,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "single_slip",
+    "railway:switch:electric": "yes",
+    "ref": "3248a/3241b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990167,
+  "lat": 48.8879853,
+  "lon": 2.3577458,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3245b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990169,
+  "lat": 48.8873242,
+  "lon": 2.3575132,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.742",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "128b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990182,
+  "lat": 48.8862560,
+  "lon": 2.3575316,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "125",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990196,
+  "lat": 48.8881468,
+  "lon": 2.3574609,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.830",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "140b"
+  }
+},
+{
+  "type": "node",
+  "id": 1867990204,
+  "lat": 48.8864964,
+  "lon": 2.3576935,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3261",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456860,
+  "lat": 48.8857324,
+  "lon": 2.3576150,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "138b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456871,
+  "lat": 48.8850852,
+  "lon": 2.3578306,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3233b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456896,
+  "lat": 48.8849731,
+  "lon": 2.3575753,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "139a"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456897,
+  "lat": 48.8850839,
+  "lon": 2.3578798,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3234b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456898,
+  "lat": 48.8857327,
+  "lon": 2.3576667,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "139b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456899,
+  "lat": 48.8847679,
+  "lon": 2.3580446,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.446",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3223a",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456918,
+  "lat": 48.8849660,
+  "lon": 2.3576297,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "138a"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456922,
+  "lat": 48.8859086,
+  "lon": 2.3580486,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.580",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3224",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456930,
+  "lat": 48.8859066,
+  "lon": 2.3579982,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.580",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3225",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456935,
+  "lat": 48.8855130,
+  "lon": 2.3580664,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.530",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3223b",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456937,
+  "lat": 48.8847360,
+  "lon": 2.3579950,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3226b",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456951,
+  "lat": 48.8851283,
+  "lon": 2.3578318,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.500",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3235",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456957,
+  "lat": 48.8852295,
+  "lon": 2.3578890,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3237a",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456965,
+  "lat": 48.8859428,
+  "lon": 2.3578737,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.585",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3237b"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456967,
+  "lat": 48.8852034,
+  "lon": 2.3579826,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3231a",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456971,
+  "lat": 48.8855129,
+  "lon": 2.3580179,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.530",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3222b",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1868456976,
+  "lat": 48.8847676,
+  "lon": 2.3581040,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "0.446",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3222a",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871309995,
+  "lat": 48.8889539,
+  "lon": 2.3573411,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "158a"
+  }
+},
+{
+  "type": "node",
+  "id": 1871309997,
+  "lat": 48.8897749,
+  "lon": 2.3572791,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "158b"
+  }
+},
+{
+  "type": "node",
+  "id": 1871310003,
+  "lat": 48.8891439,
+  "lon": 2.3575789,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3309"
+  }
+},
+{
+  "type": "node",
+  "id": 1871310009,
+  "lat": 48.8895228,
+  "lon": 2.3576609,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3302a"
+  }
+},
+{
+  "type": "node",
+  "id": 1871310010,
+  "lat": 48.8898870,
+  "lon": 2.3573123,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3322"
+  }
+},
+{
+  "type": "node",
+  "id": 1871310028,
+  "lat": 48.8900557,
+  "lon": 2.3576267,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3302b"
+  }
+},
+{
+  "type": "node",
+  "id": 1871310061,
+  "lat": 48.8898818,
+  "lon": 2.3572631,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "3321",
+    "railway:turnout_side": "right",
+    "ref": "3321"
+  }
+},
+{
+  "type": "node",
+  "id": 1871321691,
+  "lat": 48.8904008,
+  "lon": 2.3575510,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3303"
+  }
+},
+{
+  "type": "node",
+  "id": 1871321693,
+  "lat": 48.8916198,
+  "lon": 2.3570699,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3310",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871321729,
+  "lat": 48.8904269,
+  "lon": 2.3572443,
+  "tags": {
+    "name": "x3322",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 1871321737,
+  "lat": 48.8907663,
+  "lon": 2.3575085,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3304a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871340958,
+  "lat": 48.8906470,
+  "lon": 2.3576918,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "no",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871340985,
+  "lat": 48.8912099,
+  "lon": 2.3575322,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871340986,
+  "lat": 48.8903691,
+  "lon": 2.3577085,
+  "tags": {
+    "railway": "switch",
+    "railway:switch:electric": "no",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871341000,
+  "lat": 48.8918267,
+  "lon": 2.3565504,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3325a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871341013,
+  "lat": 48.8925113,
+  "lon": 2.3562681,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3325b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871416183,
+  "lat": 48.8969016,
+  "lon": 2.3545820,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "1.825",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3398",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1871416202,
+  "lat": 48.8965505,
+  "lon": 2.3546717,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "1.780",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3395b"
+  }
+},
+{
+  "type": "node",
+  "id": 1871416239,
+  "lat": 48.8954617,
+  "lon": 2.3551445,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "1.656",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3395a"
+  }
+},
+{
+  "type": "node",
+  "id": 1871416244,
+  "lat": 48.8911279,
+  "lon": 2.3574807,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3306a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1873498095,
+  "lat": 48.8988872,
+  "lon": 2.3542381,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "168",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1873498185,
+  "lat": 48.8990586,
+  "lon": 2.3549521,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "4461a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1878458531,
+  "lat": 48.9013006,
+  "lon": 2.3541360,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "4441",
+    "source": "BDOrtho IGN",
+    "source:date": "2021"
+  }
+},
+{
+  "type": "node",
+  "id": 1878458877,
+  "lat": 48.9076433,
+  "lon": 2.3525610,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "4422"
+  }
+},
+{
+  "type": "node",
+  "id": 1880022117,
+  "lat": 48.9055962,
+  "lon": 2.3523687,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "143a"
+  }
+},
+{
+  "type": "node",
+  "id": 1880022160,
+  "lat": 48.9071264,
+  "lon": 2.3521988,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "155",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1885235757,
+  "lat": 48.9136678,
+  "lon": 2.3508847,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "165a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1885235900,
+  "lat": 48.9136246,
+  "lon": 2.3508424,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "3151b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1885236033,
+  "lat": 48.9142184,
+  "lon": 2.3507919,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "165b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1885252571,
+  "lat": 48.9143562,
+  "lon": 2.3507552,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "163a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1885252602,
+  "lat": 48.9130980,
+  "lon": 2.3510902,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "161a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1885252627,
+  "lat": 48.9148825,
+  "lon": 2.3508650,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "4732",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 1901965096,
+  "lat": 48.9228340,
+  "lon": 2.3482963,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558100,
+  "lat": 49.0383970,
+  "lon": 2.1240530,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "33.098",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558103,
+  "lat": 49.0384180,
+  "lon": 2.1240893,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "33.098",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558107,
+  "lat": 49.0385674,
+  "lon": 2.1239906,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "26.920",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558113,
+  "lat": 49.0385463,
+  "lon": 2.1239559,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "26.920",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558120,
+  "lat": 49.0390162,
+  "lon": 2.1236959,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558554,
+  "lat": 49.0454086,
+  "lon": 2.1072762,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.000",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558631,
+  "lat": 49.0455547,
+  "lon": 2.1011235,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.950",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558632,
+  "lat": 49.0456088,
+  "lon": 2.1106480,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.263",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558643,
+  "lat": 49.0455868,
+  "lon": 2.1084477,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.090",
+    "source": "BDOrtho IGN;SNCF Réseau",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558657,
+  "lat": 49.0457596,
+  "lon": 2.1094017,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.172",
+    "source": "BDOrtho IGN;SNCF Réseau",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558661,
+  "lat": 49.0458175,
+  "lon": 2.1096111,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.180",
+    "source": "BDOrtho IGN;SNCF Réseau",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558682,
+  "lat": 49.0461684,
+  "lon": 2.1105397,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.262",
+    "source": "BDOrtho IGN;SNCF Réseau",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558957,
+  "lat": 49.0527694,
+  "lon": 2.1209278,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558967,
+  "lat": 49.0532513,
+  "lon": 2.1212024,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "1.386",
+    "source": "BDOrtho IGN;SNCF Réseau"
+  }
+},
+{
+  "type": "node",
+  "id": 2011558968,
+  "lat": 49.0532387,
+  "lon": 2.1212491,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "1.386",
+    "source": "BDOrtho IGN;SNCF Réseau"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637145,
+  "lat": 49.0368308,
+  "lon": 2.1252691,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "26.712",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637152,
+  "lat": 49.0372751,
+  "lon": 2.1248325,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "26.774",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637159,
+  "lat": 49.0378510,
+  "lon": 2.1244220,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637236,
+  "lat": 49.0454391,
+  "lon": 2.1072665,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.000",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637252,
+  "lat": 49.0454923,
+  "lon": 2.1080589,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637256,
+  "lat": 49.0454965,
+  "lon": 2.1086247,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.404",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637263,
+  "lat": 49.0455193,
+  "lon": 2.1094727,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.338",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637296,
+  "lat": 49.0533764,
+  "lon": 2.1214224,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637297,
+  "lat": 49.0536763,
+  "lon": 2.1216845,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637302,
+  "lat": 49.0538910,
+  "lon": 2.1217030,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.679",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637329,
+  "lat": 49.0542520,
+  "lon": 2.1221030,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637354,
+  "lat": 49.0544730,
+  "lon": 2.1223160,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637356,
+  "lat": 49.0544880,
+  "lon": 2.1223870,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011637864,
+  "lat": 49.0570300,
+  "lon": 2.1252310,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638016,
+  "lat": 49.0580628,
+  "lon": 2.1274607,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638037,
+  "lat": 49.0582840,
+  "lon": 2.1278410,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638098,
+  "lat": 49.0592533,
+  "lon": 2.1288439,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638102,
+  "lat": 49.0592905,
+  "lon": 2.1293733,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638110,
+  "lat": 49.0595635,
+  "lon": 2.1296732,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638114,
+  "lat": 49.0596840,
+  "lon": 2.1296510,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638130,
+  "lat": 49.0600356,
+  "lon": 2.1302187,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638134,
+  "lat": 49.0601482,
+  "lon": 2.1303779,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.630",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2011638140,
+  "lat": 49.0605650,
+  "lon": 2.1308540,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.692",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2053309999,
+  "lat": 49.2618584,
+  "lon": 2.4663720,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2053310005,
+  "lat": 49.2589705,
+  "lon": 2.4631408,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.599",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2053310023,
+  "lat": 49.2621151,
+  "lon": 2.4667331,
+  "tags": {
+    "note": "pk 50.002 sur la ligne 272000 (Paris-Lille) ; 67.076 sur la ligne 329000 (Pierrelaye - Creil)",
+    "railway": "switch",
+    "railway:position:exact": "50.002;67.076",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2053311676,
+  "lat": 49.2612680,
+  "lon": 2.4655837,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "50.657",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927472,
+  "lat": 49.2597695,
+  "lon": 2.4639362,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927474,
+  "lat": 49.2592865,
+  "lon": 2.4634980,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927476,
+  "lat": 49.2601983,
+  "lon": 2.4643116,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927483,
+  "lat": 49.2575143,
+  "lon": 2.4617269,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927485,
+  "lat": 49.2578141,
+  "lon": 2.4620671,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.403",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927487,
+  "lat": 49.2600665,
+  "lon": 2.4642069,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927495,
+  "lat": 49.2595449,
+  "lon": 2.4636746,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927497,
+  "lat": 49.2598966,
+  "lon": 2.4639722,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2053927501,
+  "lat": 49.2590206,
+  "lon": 2.4632595,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2053936549,
+  "lat": 49.2580960,
+  "lon": 2.4623256,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2053936559,
+  "lat": 49.2569810,
+  "lon": 2.4610595,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.294",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2053936569,
+  "lat": 49.2576623,
+  "lon": 2.4617091,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.390",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2055565730,
+  "lat": 49.2629001,
+  "lon": 2.4672822,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2055565731,
+  "lat": 49.2627012,
+  "lon": 2.4671522,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2055565735,
+  "lat": 49.2630925,
+  "lon": 2.4674784,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "50.128",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088934815,
+  "lat": 49.2486166,
+  "lon": 2.4519961,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "65.232",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088934834,
+  "lat": 49.2479025,
+  "lon": 2.4511994,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "65.133"
+  }
+},
+{
+  "type": "node",
+  "id": 2088934931,
+  "lat": 49.2483266,
+  "lon": 2.4516725,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2088934963,
+  "lat": 49.2303313,
+  "lon": 2.4350183,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "62.849",
+    "railway:switch": "single_slip",
+    "railway:switch:configuration": "inside",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088934975,
+  "lat": 49.2311414,
+  "lon": 2.4355479,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "62.950",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088935014,
+  "lat": 49.2287748,
+  "lon": 2.4338688,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964216,
+  "lat": 49.2494807,
+  "lon": 2.4527367,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "single_slip",
+    "railway:switch:configuration": "inside"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964218,
+  "lat": 49.2491111,
+  "lon": 2.4523234,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "65.282",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964249,
+  "lat": 49.2502437,
+  "lon": 2.4533755,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "65.424",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964259,
+  "lat": 49.2549619,
+  "lon": 2.4584233,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964269,
+  "lat": 49.2498083,
+  "lon": 2.4531007,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "65.379",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964271,
+  "lat": 49.2551843,
+  "lon": 2.4587308,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "66.111",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964276,
+  "lat": 49.2595537,
+  "lon": 2.4637378,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2088964291,
+  "lat": 49.2592904,
+  "lon": 2.4634398,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513028,
+  "lat": 49.1559153,
+  "lon": 2.3364002,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513029,
+  "lat": 49.1537820,
+  "lon": 2.3053012,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "48.075",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513031,
+  "lat": 49.1558354,
+  "lon": 2.3366444,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513080,
+  "lat": 49.1490878,
+  "lon": 2.2821803,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.280",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513111,
+  "lat": 49.2607429,
+  "lon": 2.4653467,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "49.816",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2089513149,
+  "lat": 49.1537111,
+  "lon": 2.3047045,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "48.031",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2118805294,
+  "lat": 49.1493230,
+  "lon": 2.2825060,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "36.813",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2118805307,
+  "lat": 49.1490118,
+  "lon": 2.2818237,
+  "tags": {
+    "railway": "railway_crossing",
+    "railway:position:exact": "36.755",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2118805334,
+  "lat": 49.1487975,
+  "lon": 2.2811260,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "36.695",
+    "ref": "13",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2118805526,
+  "lat": 49.1491848,
+  "lon": 2.2821322,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "36.780",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2354285763,
+  "lat": 49.0100367,
+  "lon": 2.1882786,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2354286078,
+  "lat": 49.0461573,
+  "lon": 2.0984197,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.160",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354286082,
+  "lat": 49.0462812,
+  "lon": 2.0978852,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354815073,
+  "lat": 49.0065829,
+  "lon": 2.1999824,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.128",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354815075,
+  "lat": 49.0064866,
+  "lon": 2.2001153,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.110",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354815080,
+  "lat": 49.0069522,
+  "lon": 2.1988817,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.232",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354815096,
+  "lat": 49.0082096,
+  "lon": 2.1945542,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.590",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354815098,
+  "lat": 49.0087333,
+  "lon": 2.1928608,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.715",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904573,
+  "lat": 48.9805376,
+  "lon": 2.2743752,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.947",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904578,
+  "lat": 48.9805686,
+  "lon": 2.2743798,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.947",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904606,
+  "lat": 48.9808366,
+  "lon": 2.2701892,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.250",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904622,
+  "lat": 48.9809659,
+  "lon": 2.2696054,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904627,
+  "lat": 48.9810242,
+  "lon": 2.2693839,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.316",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904628,
+  "lat": 48.9810221,
+  "lon": 2.2700507,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.270",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904636,
+  "lat": 48.9811304,
+  "lon": 2.2693984,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.315",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904641,
+  "lat": 48.9811810,
+  "lon": 2.2680495,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.420",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904650,
+  "lat": 48.9812164,
+  "lon": 2.2688342,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904654,
+  "lat": 48.9812640,
+  "lon": 2.2685028,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904667,
+  "lat": 48.9813938,
+  "lon": 2.2679830,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904671,
+  "lat": 48.9814426,
+  "lon": 2.2676930,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.450",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904676,
+  "lat": 48.9814961,
+  "lon": 2.2681310,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.422",
+    "railway:switch": "double_slip",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904694,
+  "lat": 48.9816318,
+  "lon": 2.2673597,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.490",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904696,
+  "lat": 48.9817322,
+  "lon": 2.2676058,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.470",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904713,
+  "lat": 48.9817415,
+  "lon": 2.2671428,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904725,
+  "lat": 48.9820110,
+  "lon": 2.2667110,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904727,
+  "lat": 48.9820270,
+  "lon": 2.2666690,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904869,
+  "lat": 48.9832483,
+  "lon": 2.2620706,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.910",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904870,
+  "lat": 48.9837059,
+  "lon": 2.2609795,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.995",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2354904874,
+  "lat": 48.9839325,
+  "lon": 2.2602729,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "15.072",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2355018088,
+  "lat": 48.9803359,
+  "lon": 2.2766676,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.779",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265113,
+  "lat": 49.0084909,
+  "lon": 2.1939629,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.626",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265114,
+  "lat": 49.0085936,
+  "lon": 2.1933729,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.673",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265115,
+  "lat": 49.0086710,
+  "lon": 2.1930948,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265116,
+  "lat": 49.0088507,
+  "lon": 2.1922093,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.765",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2362265117,
+  "lat": 49.0090583,
+  "lon": 2.1918807,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "20.795",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913664,
+  "lat": 49.0670061,
+  "lon": 2.3243606,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.572",
+    "railway:ref": "107a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913666,
+  "lat": 49.0673270,
+  "lon": 2.3251446,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.630",
+    "railway:ref": "107b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913670,
+  "lat": 49.0677075,
+  "lon": 2.3258533,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.694",
+    "railway:ref": "109b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913673,
+  "lat": 49.0678019,
+  "lon": 2.3261548,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.724",
+    "railway:ref": "110b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913676,
+  "lat": 49.0684103,
+  "lon": 2.3273836,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.810",
+    "railway:ref": "111b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913677,
+  "lat": 49.0684737,
+  "lon": 2.3276057,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.855",
+    "railway:ref": "114a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508913684,
+  "lat": 49.0688250,
+  "lon": 2.3284175,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.917",
+    "railway:ref": "114b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914393,
+  "lat": 49.1437842,
+  "lon": 2.2683349,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "35.585",
+    "railway:ref": "100a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914398,
+  "lat": 49.1441152,
+  "lon": 2.2687131,
+  "tags": {
+    "note": "pk 35.665 sur la ligne 325000 (Épinay-Villetaneuse au Tréport) ; pk 45.142 sur la ligne 329000 (Pierrelaye - Creil)",
+    "railway": "switch",
+    "railway:position:exact": "35.665;45.142",
+    "railway:switch": "single_slip",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914430,
+  "lat": 49.1456424,
+  "lon": 2.2713082,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.400",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914431,
+  "lat": 49.1458197,
+  "lon": 2.2719269,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.450",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914432,
+  "lat": 49.1458548,
+  "lon": 2.2719012,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.450",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914434,
+  "lat": 49.1459552,
+  "lon": 2.2721725,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914436,
+  "lat": 49.1460433,
+  "lon": 2.2722882,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914442,
+  "lat": 49.1461277,
+  "lon": 2.2725467,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914466,
+  "lat": 49.1463443,
+  "lon": 2.2730798,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914490,
+  "lat": 49.1464666,
+  "lon": 2.2737850,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.600",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914499,
+  "lat": 49.1465755,
+  "lon": 2.2751367,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914507,
+  "lat": 49.1466233,
+  "lon": 2.2755126,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914522,
+  "lat": 49.1466660,
+  "lon": 2.2755454,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914549,
+  "lat": 49.1467704,
+  "lon": 2.2760081,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914566,
+  "lat": 49.1468333,
+  "lon": 2.2762754,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914579,
+  "lat": 49.1468238,
+  "lon": 2.2760551,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508914597,
+  "lat": 49.1468187,
+  "lon": 2.2747038,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.679",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508943461,
+  "lat": 49.1484880,
+  "lon": 2.2792846,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2508943463,
+  "lat": 49.1485390,
+  "lon": 2.2797461,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508943464,
+  "lat": 49.1485501,
+  "lon": 2.2795160,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2508943465,
+  "lat": 49.1485842,
+  "lon": 2.2800275,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.115",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2508943467,
+  "lat": 49.1486763,
+  "lon": 2.2804771,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.127",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105519,
+  "lat": 49.0595451,
+  "lon": 2.3204961,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "23.630",
+    "railway:ref": "101b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105555,
+  "lat": 49.0628361,
+  "lon": 2.3204559,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "23.970",
+    "railway:ref": "102",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105559,
+  "lat": 49.0628563,
+  "lon": 2.3204006,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "23.974",
+    "railway:ref": "103a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105588,
+  "lat": 49.0635924,
+  "lon": 2.3205495,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.105",
+    "railway:ref": "103b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105632,
+  "lat": 49.0649636,
+  "lon": 2.3214865,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "4",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105638,
+  "lat": 49.0650079,
+  "lon": 2.3215263,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "6",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105654,
+  "lat": 49.0654280,
+  "lon": 2.3220594,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "8",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105814,
+  "lat": 49.0672993,
+  "lon": 2.3254440,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "14",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105825,
+  "lat": 49.0675882,
+  "lon": 2.3258900,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "16",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2513105830,
+  "lat": 49.0678387,
+  "lon": 2.3263171,
+  "tags": {
+    "railway": "railway_crossing",
+    "railway:position:exact": "24.720",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2515585775,
+  "lat": 48.9767535,
+  "lon": 2.3398158,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "11.734",
+    "railway:ref": "2",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2515586092,
+  "lat": 48.9935777,
+  "lon": 2.3675645,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.460",
+    "railway:ref": "2",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2515586101,
+  "lat": 48.9947827,
+  "lon": 2.3681993,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.637",
+    "railway:ref": "1b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2515586260,
+  "lat": 48.9985764,
+  "lon": 2.3689579,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "15.040",
+    "railway:ref": "3b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 2621805202,
+  "lat": 48.8875379,
+  "lon": 2.3578347,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "double_slip",
+    "railway:switch:electric": "yes",
+    "ref": "3245ac/3244bd",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 2621805204,
+  "lat": 48.8871744,
+  "lon": 2.3578645,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "single_slip",
+    "ref": "3241a/3240b"
+  }
+},
+{
+  "type": "node",
+  "id": 2621805206,
+  "lat": 48.8871767,
+  "lon": 2.3579213,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "single_slip",
+    "ref": "3244a/3243b"
+  }
+},
+{
+  "type": "node",
+  "id": 2621805209,
+  "lat": 48.8879847,
+  "lon": 2.3579187,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3248b"
+  }
+},
+{
+  "type": "node",
+  "id": 2624163145,
+  "lat": 48.8904171,
+  "lon": 2.3571964,
+  "tags": {
+    "name": "x3321a",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 2624860458,
+  "lat": 48.9084387,
+  "lon": 2.3519208,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "2621a"
+  }
+},
+{
+  "type": "node",
+  "id": 2712275627,
+  "lat": 48.9523877,
+  "lon": 2.3335997,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 2712275630,
+  "lat": 48.9529735,
+  "lon": 2.3331226,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2712275636,
+  "lat": 48.9530566,
+  "lon": 2.3329710,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2712275639,
+  "lat": 48.9535444,
+  "lon": 2.3326914,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2712275806,
+  "lat": 48.9543122,
+  "lon": 2.3320688,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "8.529",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 2712275818,
+  "lat": 48.9553141,
+  "lon": 2.3312321,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "8.661",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 3423109472,
+  "lat": 48.9809766,
+  "lon": 2.2689482,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.355",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 3794163126,
+  "lat": 48.9598873,
+  "lon": 2.3260429,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "9.299",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 3794163127,
+  "lat": 48.9605481,
+  "lon": 2.3250266,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 4002455026,
+  "lat": 49.1449455,
+  "lon": 2.2696462,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.257",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4002455028,
+  "lat": 49.1451530,
+  "lon": 2.2702091,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4002455030,
+  "lat": 49.1459806,
+  "lon": 2.2729299,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4002496167,
+  "lat": 49.1451889,
+  "lon": 2.2702083,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.305",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4005603250,
+  "lat": 49.0891470,
+  "lon": 2.2009145,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4006041990,
+  "lat": 49.0902126,
+  "lon": 2.2013835,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4006041993,
+  "lat": 49.0891558,
+  "lon": 2.2007860,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4007927015,
+  "lat": 49.0547981,
+  "lon": 2.1226220,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164590,
+  "lat": 49.0131763,
+  "lon": 2.2456934,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "18.353",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164592,
+  "lat": 49.0142479,
+  "lon": 2.2442233,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "18.513",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164605,
+  "lat": 49.0169214,
+  "lon": 2.2402637,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "18.928",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164607,
+  "lat": 49.0162711,
+  "lon": 2.2414052,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "18.816",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164611,
+  "lat": 49.0164617,
+  "lon": 2.2409881,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164613,
+  "lat": 49.0159880,
+  "lon": 2.2416141,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4390164621,
+  "lat": 49.0132754,
+  "lon": 2.2454789,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "18.371",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4394939659,
+  "lat": 49.0877919,
+  "lon": 2.2009008,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.885",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4394939665,
+  "lat": 49.0896306,
+  "lon": 2.2011526,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.067",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4394939667,
+  "lat": 49.0877537,
+  "lon": 2.2009088,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.850",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 4894525404,
+  "lat": 48.8873580,
+  "lon": 2.3578800,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962535,
+  "lat": 49.0642784,
+  "lon": 2.3209054,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "2",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962576,
+  "lat": 49.0673455,
+  "lon": 2.3251850,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.635",
+    "railway:ref": "109a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962580,
+  "lat": 49.0672531,
+  "lon": 2.3251043,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.630",
+    "railway:ref": "110a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962582,
+  "lat": 49.0678823,
+  "lon": 2.3264118,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "18d",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962583,
+  "lat": 49.0678902,
+  "lon": 2.3264022,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "18b",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962584,
+  "lat": 49.0677982,
+  "lon": 2.3262237,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "11a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962585,
+  "lat": 49.0677891,
+  "lon": 2.3262339,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "11c",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962590,
+  "lat": 49.0680126,
+  "lon": 2.3266121,
+  "tags": {
+    "railway": "railway_crossing",
+    "railway:position:exact": "24.774",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962621,
+  "lat": 49.0667369,
+  "lon": 2.3235876,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "9",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962625,
+  "lat": 49.0676999,
+  "lon": 2.3256308,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "7",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962627,
+  "lat": 49.0678757,
+  "lon": 2.3260961,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "1",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962630,
+  "lat": 49.0682561,
+  "lon": 2.3270505,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "24.780",
+    "railway:ref": "5",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5122962633,
+  "lat": 49.0678906,
+  "lon": 2.3261349,
+  "tags": {
+    "railway": "switch",
+    "railway:ref": "3",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5123966368,
+  "lat": 49.0587587,
+  "lon": 2.3204517,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "23.545",
+    "railway:ref": "101a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5124781655,
+  "lat": 48.9771474,
+  "lon": 2.3404461,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "11.795",
+    "railway:ref": "1",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5124781696,
+  "lat": 48.9978798,
+  "lon": 2.3689294,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.982",
+    "railway:ref": "3a",
+    "source": "BDOrtho IGN",
+    "source:date": "2015"
+  }
+},
+{
+  "type": "node",
+  "id": 5222676793,
+  "lat": 48.8852228,
+  "lon": 2.3579883,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.516",
+    "ref": "3025a"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677031,
+  "lat": 48.8864019,
+  "lon": 2.3578868,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.730",
+    "ref": "3028b"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677039,
+  "lat": 48.8864031,
+  "lon": 2.3580199,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.730",
+    "ref": "3027b"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677054,
+  "lat": 48.8843102,
+  "lon": 2.3579934,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.415",
+    "ref": "3022b"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677055,
+  "lat": 48.8835696,
+  "lon": 2.3579414,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.330",
+    "ref": "3022a"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677056,
+  "lat": 48.8835674,
+  "lon": 2.3580154,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.330",
+    "ref": "3021a"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677057,
+  "lat": 48.8843095,
+  "lon": 2.3579403,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.415",
+    "ref": "3021b"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677058,
+  "lat": 48.8846842,
+  "lon": 2.3578846,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.440",
+    "ref": "3024a"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677059,
+  "lat": 48.8852070,
+  "lon": 2.3579417,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.515",
+    "railway:switch:electric": "yes",
+    "ref": "3024b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677060,
+  "lat": 48.8852078,
+  "lon": 2.3579884,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.515",
+    "railway:switch:electric": "yes",
+    "ref": "3023b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677061,
+  "lat": 48.8846830,
+  "lon": 2.3580528,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.440",
+    "ref": "3023a"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677062,
+  "lat": 48.8856543,
+  "lon": 2.3579830,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.605",
+    "ref": "3026b"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677063,
+  "lat": 48.8856528,
+  "lon": 2.3579397,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.605",
+    "ref": "3025b"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677064,
+  "lat": 48.8858447,
+  "lon": 2.3579388,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.645",
+    "ref": "3028a"
+  }
+},
+{
+  "type": "node",
+  "id": 5222677065,
+  "lat": 48.8858467,
+  "lon": 2.3579800,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "0.645",
+    "ref": "3027a"
+  }
+},
+{
+  "type": "node",
+  "id": 5241692269,
+  "lat": 48.9362014,
+  "lon": 2.3452870,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.241",
+    "ref": "1241a",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5241692270,
+  "lat": 48.9370048,
+  "lon": 2.3451613,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "6.334",
+    "ref": "1241b",
+    "source": "BD Ortho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258528030,
+  "lat": 48.9741805,
+  "lon": 2.3049534,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "11.519",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258528033,
+  "lat": 48.9741385,
+  "lon": 2.3051275,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "11.500",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656584,
+  "lat": 48.9804622,
+  "lon": 2.2766613,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.782",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656585,
+  "lat": 48.9804626,
+  "lon": 2.2766269,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.783",
+    "railway:switch:electric": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656586,
+  "lat": 48.9804706,
+  "lon": 2.2761776,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.813",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656589,
+  "lat": 48.9804199,
+  "lon": 2.2752271,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656590,
+  "lat": 48.9804143,
+  "lon": 2.2744256,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.928",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656591,
+  "lat": 48.9805409,
+  "lon": 2.2751014,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.893",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656592,
+  "lat": 48.9804985,
+  "lon": 2.2763475,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.803",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656593,
+  "lat": 48.9804976,
+  "lon": 2.2763860,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.801",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656594,
+  "lat": 48.9805059,
+  "lon": 2.2777420,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.701",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656601,
+  "lat": 48.9805430,
+  "lon": 2.2771829,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.688",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656602,
+  "lat": 48.9805484,
+  "lon": 2.2777767,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.688",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656605,
+  "lat": 48.9806300,
+  "lon": 2.2746257,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.925"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656608,
+  "lat": 48.9805068,
+  "lon": 2.2777807,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.699",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656609,
+  "lat": 48.9805491,
+  "lon": 2.2778191,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.686",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656610,
+  "lat": 48.9805395,
+  "lon": 2.2795405,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "13.572",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258656611,
+  "lat": 48.9805830,
+  "lon": 2.2798295,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 5258700750,
+  "lat": 48.9754074,
+  "lon": 2.3030553,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "11.710",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258700760,
+  "lat": 48.9836046,
+  "lon": 2.2612557,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "14.982",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258700766,
+  "lat": 48.9839885,
+  "lon": 2.2601251,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "15.074",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258700767,
+  "lat": 48.9843458,
+  "lon": 2.2592672,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "15.150",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5258700796,
+  "lat": 48.9811086,
+  "lon": 2.2683527,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945937,
+  "lat": 49.0457625,
+  "lon": 2.1012373,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.948",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945938,
+  "lat": 49.0459293,
+  "lon": 2.1002011,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.033",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945939,
+  "lat": 49.0456590,
+  "lon": 2.1011714,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.948",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945940,
+  "lat": 49.0458327,
+  "lon": 2.1001045,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.038",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945941,
+  "lat": 49.0458652,
+  "lon": 2.1001142,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.038",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945942,
+  "lat": 49.0456281,
+  "lon": 2.1011592,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.948",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945945,
+  "lat": 49.0455241,
+  "lon": 2.1011088,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.950",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5261945946,
+  "lat": 49.0457589,
+  "lon": 2.1000768,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.038",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5272502254,
+  "lat": 49.0464985,
+  "lon": 2.0974370,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "29.248",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5530007951,
+  "lat": 48.8877804,
+  "lon": 2.3574918,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5536614521,
+  "lat": 48.8845493,
+  "lon": 2.3576377,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5536614522,
+  "lat": 48.8853724,
+  "lon": 2.3576197,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5584404615,
+  "lat": 48.8972073,
+  "lon": 2.3545301,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3399a"
+  }
+},
+{
+  "type": "node",
+  "id": 5584406323,
+  "lat": 48.8983390,
+  "lon": 2.3543797,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "3399b"
+  }
+},
+{
+  "type": "node",
+  "id": 5584513003,
+  "lat": 48.9148686,
+  "lon": 2.3506682,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "163b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5598609724,
+  "lat": 48.8869525,
+  "lon": 2.3575000,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5598609737,
+  "lat": 48.8847323,
+  "lon": 2.3578365,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5598646413,
+  "lat": 48.8834937,
+  "lon": 2.3578811,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5598646416,
+  "lat": 48.8837844,
+  "lon": 2.3578667,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5598646418,
+  "lat": 48.8840054,
+  "lon": 2.3579747,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3227b"
+  }
+},
+{
+  "type": "node",
+  "id": 5598647023,
+  "lat": 48.8851304,
+  "lon": 2.3580590,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5598647034,
+  "lat": 48.8838642,
+  "lon": 2.3577406,
+  "tags": {
+    "operator": "SNCF Réseau",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5792377818,
+  "lat": 48.8870647,
+  "lon": 2.3576830,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "3263a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5820156924,
+  "lat": 49.1460776,
+  "lon": 2.2728352,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.516",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5820156925,
+  "lat": 49.1454309,
+  "lon": 2.2709742,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.375",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5820156927,
+  "lat": 49.1456529,
+  "lon": 2.2714711,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.412",
+    "railway:switch": "double_slip"
+  }
+},
+{
+  "type": "node",
+  "id": 5854877142,
+  "lat": 48.9284059,
+  "lon": 2.3471356,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.365",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "1226a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5854877143,
+  "lat": 48.9312713,
+  "lon": 2.3464089,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.694",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1224b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5854877144,
+  "lat": 48.9305791,
+  "lon": 2.3465346,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:position:exact": "5.612",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "right",
+    "ref": "1224a",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5856766962,
+  "lat": 48.9136304,
+  "lon": 2.3508941,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:switch:electric": "yes",
+    "railway:turnout_side": "left",
+    "ref": "161b",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 5856766967,
+  "lat": 48.9130919,
+  "lon": 2.3510356,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "3153b"
+  }
+},
+{
+  "type": "node",
+  "id": 5860391614,
+  "lat": 48.9805087,
+  "lon": 2.2751475,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 5860391616,
+  "lat": 48.9804310,
+  "lon": 2.2755484,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5860391617,
+  "lat": 48.9804370,
+  "lon": 2.2757934,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 5917009892,
+  "lat": 49.0580268,
+  "lon": 2.1273981,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 6555119625,
+  "lat": 48.9110168,
+  "lon": 2.3515176,
+  "tags": {
+    "railway": "switch",
+    "railway:local_operated": "no",
+    "railway:switch": "default",
+    "railway:turnout_side": "left",
+    "ref": "2815"
+  }
+},
+{
+  "type": "node",
+  "id": 6797169016,
+  "lat": 48.9550360,
+  "lon": 2.3318061,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "8.617",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 6797169021,
+  "lat": 48.9539861,
+  "lon": 2.3325115,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "8.482",
+    "railway:switch:electric": "yes",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 6797169026,
+  "lat": 48.9536142,
+  "lon": 2.3326545,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 6797169027,
+  "lat": 48.9536115,
+  "lon": 2.3326407,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 6797169028,
+  "lat": 48.9534785,
+  "lon": 2.3327422,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 6797169029,
+  "lat": 48.9534741,
+  "lon": 2.3327279,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN",
+    "source:date": "2018"
+  }
+},
+{
+  "type": "node",
+  "id": 7609729653,
+  "lat": 48.9803897,
+  "lon": 2.2758862,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8291487372,
+  "lat": 49.1461750,
+  "lon": 2.2726456,
+  "tags": {
+    "railway": "switch",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 8379246307,
+  "lat": 49.0881467,
+  "lon": 2.2008433,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.890",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 8963686100,
+  "lat": 49.0457459,
+  "lon": 2.1006429,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 8963686101,
+  "lat": 49.0456439,
+  "lon": 2.1005796,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 8971456691,
+  "lat": 48.8907350,
+  "lon": 2.3571499,
+  "tags": {
+    "name": "x3321b",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 8971456692,
+  "lat": 48.8911094,
+  "lon": 2.3571616,
+  "tags": {
+    "name": "x3310",
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 9161414037,
+  "lat": 49.2218696,
+  "lon": 2.4290910,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 9201283468,
+  "lat": 49.2582633,
+  "lon": 2.4623323,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "66.542",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9201283471,
+  "lat": 49.2565617,
+  "lon": 2.4603796,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "66.311",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9201283477,
+  "lat": 49.2576904,
+  "lon": 2.4617406,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "66.463",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9203431351,
+  "lat": 49.2619826,
+  "lon": 2.4665467,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 9500030392,
+  "lat": 49.0884646,
+  "lon": 2.2005822,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "36.405",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500030393,
+  "lat": 49.0889591,
+  "lon": 2.2007719,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "36.450",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500133089,
+  "lat": 49.0535562,
+  "lon": 2.1214030,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "28.636",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500537165,
+  "lat": 49.1493723,
+  "lon": 2.2829057,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.342",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500537168,
+  "lat": 49.1501017,
+  "lon": 2.2850240,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "46.511",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500537196,
+  "lat": 49.1461624,
+  "lon": 2.2732668,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.548",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500537200,
+  "lat": 49.1463665,
+  "lon": 2.2739352,
+  "tags": {
+    "railway": "switch",
+    "railway:position:exact": "45.609",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9500611822,
+  "lat": 49.1457571,
+  "lon": 2.2716933,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 9882528165,
+  "lat": 48.8961158,
+  "lon": 2.3548582,
+  "tags": {
+    "railway": "railway_crossing",
+    "source": "BDOrtho IGN"
+  }
+},
+{
+  "type": "node",
+  "id": 13120914694,
+  "lat": 48.8840059,
+  "lon": 2.3579720,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 13120914695,
+  "lat": 48.8854469,
+  "lon": 2.3579630,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 13702639591,
+  "lat": 48.9360289,
+  "lon": 2.3452558,
+  "tags": {
+    "railway": "railway_crossing"
+  }
+},
+{
+  "type": "node",
+  "id": 13702639592,
+  "lat": 48.9360373,
+  "lon": 2.3451426,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 13702639593,
+  "lat": 48.9360200,
+  "lon": 2.3453687,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 13702639594,
+  "lat": 48.9360485,
+  "lon": 2.3453638,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 13702639595,
+  "lat": 48.9360081,
+  "lon": 2.3451463,
+  "tags": {
+    "railway": "switch"
+  }
+},
+{
+  "type": "node",
+  "id": 13894846426,
+  "lat": 48.9109366,
+  "lon": 2.3519342,
+  "tags": {
+    "railway": "switch",
+    "railway:switch": "default",
+    "railway:turnout_side": "right",
+    "ref": "4706b"
+  }
+}
+
+  ]
+}

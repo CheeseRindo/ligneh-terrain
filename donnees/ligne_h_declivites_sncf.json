@@ -1,0 +1,818 @@
+[
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-A",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "014+610",
+  "pk_fin": "014+870",
+  "debut": [
+   4466.1,
+   12442.3
+  ],
+  "fin": [
+   4649.1,
+   12616.4
+  ]
+ },
+ {
+  "code_ligne": "328000",
+  "ligne": "Ligne d'Ermont-Eaubonne à Valmondois",
+  "voie": "328000-1-V1",
+  "type": "PENTE",
+  "valeur_pour_mille": 7.0,
+  "pk_debut": "013+750",
+  "pk_fin": "013+784",
+  "debut": [
+   -5634.0,
+   11127.1
+  ],
+  "fin": [
+   -5668.7,
+   11127.4
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-7",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+585",
+  "debut": [
+   -25.4,
+   0.6
+  ],
+  "fin": [
+   144.7,
+   549.8
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-32",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+620",
+  "debut": [
+   130.7,
+   1.2
+  ],
+  "fin": [
+   200.0,
+   589.1
+  ]
+ },
+ {
+  "code_ligne": "328000",
+  "ligne": "Ligne d'Ermont-Eaubonne à Valmondois",
+  "voie": "328000-1-V1",
+  "type": "RAMPE",
+  "valeur_pour_mille": 6.0,
+  "pk_debut": "013+894",
+  "pk_fin": "014+206",
+  "debut": [
+   -5780.7,
+   11134.7
+  ],
+  "fin": [
+   -6086.9,
+   11165.1
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-11",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+742",
+  "debut": [
+   7.2,
+   -7.4
+  ],
+  "fin": [
+   166.0,
+   712.8
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-2",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+160",
+  "pk_fin": "000+438",
+  "debut": [
+   -24.0,
+   125.3
+  ],
+  "fin": [
+   116.2,
+   412.3
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-8",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+742",
+  "debut": [
+   -14.1,
+   -2.9
+  ],
+  "fin": [
+   151.4,
+   712.6
+  ]
+ },
+ {
+  "code_ligne": "328000",
+  "ligne": "Ligne d'Ermont-Eaubonne à Valmondois",
+  "voie": "328000-1-V1",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "014+206",
+  "pk_fin": "014+225",
+  "debut": [
+   -6086.9,
+   11165.1
+  ],
+  "fin": [
+   -6105.2,
+   11168.7
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-6",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+450",
+  "debut": [
+   -29.9,
+   1.9
+  ],
+  "fin": [
+   128.2,
+   420.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-12",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+620",
+  "debut": [
+   21.2,
+   -8.1
+  ],
+  "fin": [
+   170.6,
+   585.2
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-20",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+660",
+  "debut": [
+   91.7,
+   15.8
+  ],
+  "fin": [
+   183.4,
+   631.8
+  ]
+ },
+ {
+  "code_ligne": "338000",
+  "ligne": "Ligne d'Achères à Pontoise",
+  "voie": "338000-1-V2",
+  "type": "PENTE",
+  "valeur_pour_mille": 3.3,
+  "pk_debut": "021+000",
+  "pk_fin": "021+134",
+  "debut": [
+   -18925.5,
+   8746.8
+  ],
+  "fin": [
+   -19038.8,
+   8673.1
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-35",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+580",
+  "debut": [
+   161.5,
+   -8.4
+  ],
+  "fin": [
+   208.5,
+   557.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-31",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+585",
+  "debut": [
+   124.7,
+   2.8
+  ],
+  "fin": [
+   195.4,
+   558.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-30",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+660",
+  "debut": [
+   108.7,
+   9.7
+  ],
+  "fin": [
+   183.4,
+   631.8
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-33",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+620",
+  "debut": [
+   146.7,
+   -2.6
+  ],
+  "fin": [
+   200.0,
+   589.1
+  ]
+ },
+ {
+  "code_ligne": "338000",
+  "ligne": "Ligne d'Achères à Pontoise",
+  "voie": "338000-1-V2",
+  "type": "PENTE",
+  "valeur_pour_mille": 1.7,
+  "pk_debut": "020+850",
+  "pk_fin": "021+000",
+  "debut": [
+   -18789.1,
+   8812.5
+  ],
+  "fin": [
+   -18925.5,
+   8746.8
+  ]
+ },
+ {
+  "code_ligne": "316000",
+  "ligne": "Ligne de Creil à Beauvais",
+  "voie": "316000-1-UNIQUE",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "059+190",
+  "pk_fin": "059+667",
+  "debut": [
+   782.5,
+   43071.5
+  ],
+  "fin": [
+   718.0,
+   43540.0
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-B",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "014+610",
+  "pk_fin": "014+870",
+  "debut": [
+   4473.6,
+   12434.6
+  ],
+  "fin": [
+   4656.3,
+   12609.8
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-9",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+742",
+  "debut": [
+   -9.0,
+   -4.0
+  ],
+  "fin": [
+   156.6,
+   713.0
+  ]
+ },
+ {
+  "code_ligne": "329000",
+  "ligne": "Ligne de Pierrelaye à Creil",
+  "voie": "329000-1-V1",
+  "type": "PENTE",
+  "valeur_pour_mille": 3.0,
+  "pk_debut": "028+970",
+  "pk_fin": "029+490",
+  "debut": [
+   -16752.6,
+   19638.3
+  ],
+  "fin": [
+   -16370.2,
+   19991.6
+  ]
+ },
+ {
+  "code_ligne": "328000",
+  "ligne": "Ligne d'Ermont-Eaubonne à Valmondois",
+  "voie": "328000-1-V1",
+  "type": "RAMPE",
+  "valeur_pour_mille": 3.4,
+  "pk_debut": "013+784",
+  "pk_fin": "013+894",
+  "debut": [
+   -5668.7,
+   11127.4
+  ],
+  "fin": [
+   -5780.7,
+   11134.7
+  ]
+ },
+ {
+  "code_ligne": "325000",
+  "ligne": "Ligne d'Épinay-Villetaneuse au Tréport-Mers",
+  "voie": "325000-1-V1",
+  "type": "RAMPE",
+  "valeur_pour_mille": 9.0,
+  "pk_debut": "023+700",
+  "pk_fin": "023+830",
+  "debut": [
+   -2381.8,
+   19954.9
+  ],
+  "fin": [
+   -2382.7,
+   20084.7
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-17",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+450",
+  "debut": [
+   74.0,
+   22.0
+  ],
+  "fin": [
+   168.1,
+   425.5
+  ]
+ },
+ {
+  "code_ligne": "229000",
+  "ligne": "Ligne de La Plaine à Hirson et Anor (frontière)",
+  "voie": "229000-1-V2BIS",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "004+000",
+  "pk_fin": "004+095",
+  "debut": [
+   185.2,
+   3808.3
+  ],
+  "fin": [
+   259.3,
+   3869.0
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-36",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+580",
+  "debut": [
+   166.0,
+   -10.1
+  ],
+  "fin": [
+   208.5,
+   557.5
+  ]
+ },
+ {
+  "code_ligne": "338000",
+  "ligne": "Ligne d'Achères à Pontoise",
+  "voie": "338000-1-V1",
+  "type": "PENTE",
+  "valeur_pour_mille": 3.4,
+  "pk_debut": "019+900",
+  "pk_fin": "020+100",
+  "debut": [
+   -17871.7,
+   9011.8
+  ],
+  "fin": [
+   -18080.0,
+   8999.4
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-21",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+665",
+  "debut": [
+   104.3,
+   11.2
+  ],
+  "fin": [
+   187.3,
+   631.6
+  ]
+ },
+ {
+  "code_ligne": "325000",
+  "ligne": "Ligne d'Épinay-Villetaneuse au Tréport-Mers",
+  "voie": "325000-1-V2",
+  "type": "RAMPE",
+  "valeur_pour_mille": 9.0,
+  "pk_debut": "023+700",
+  "pk_fin": "023+830",
+  "debut": [
+   -2378.1,
+   19955.7
+  ],
+  "fin": [
+   -2378.8,
+   20087.0
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-16",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+400",
+  "debut": [
+   55.7,
+   -1.8
+  ],
+  "fin": [
+   164.9,
+   380.0
+  ]
+ },
+ {
+  "code_ligne": "325000",
+  "ligne": "Ligne d'Épinay-Villetaneuse au Tréport-Mers",
+  "voie": "325000-1-V2",
+  "type": "RAMPE",
+  "valeur_pour_mille": 3.0,
+  "pk_debut": "024+680",
+  "pk_fin": "024+800",
+  "debut": [
+   -1996.6,
+   20770.9
+  ],
+  "fin": [
+   -1893.2,
+   20842.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-VDO",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "007+360",
+  "pk_fin": "007+806",
+  "debut": [
+   -577.8,
+   7227.1
+  ],
+  "fin": [
+   -283.1,
+   7556.1
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-14",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+742",
+  "debut": [
+   40.2,
+   -5.1
+  ],
+  "fin": [
+   170.5,
+   713.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-5",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+742",
+  "debut": [
+   -41.9,
+   7.2
+  ],
+  "fin": [
+   147.1,
+   712.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-13",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+450",
+  "debut": [
+   25.1,
+   -8.9
+  ],
+  "fin": [
+   150.4,
+   422.4
+  ]
+ },
+ {
+  "code_ligne": "338000",
+  "ligne": "Ligne d'Achères à Pontoise",
+  "voie": "338000-1-V2",
+  "type": "PENTE",
+  "valeur_pour_mille": 0.6,
+  "pk_debut": "020+700",
+  "pk_fin": "020+850",
+  "debut": [
+   -18652.2,
+   8877.3
+  ],
+  "fin": [
+   -18789.1,
+   8812.5
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-10",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+742",
+  "debut": [
+   3.0,
+   -6.1
+  ],
+  "fin": [
+   161.4,
+   712.9
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-15",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+360",
+  "debut": [
+   51.4,
+   -0.5
+  ],
+  "fin": [
+   158.1,
+   343.1
+  ]
+ },
+ {
+  "code_ligne": "338000",
+  "ligne": "Ligne d'Achères à Pontoise",
+  "voie": "338000-1-V2",
+  "type": "RAMPE",
+  "valeur_pour_mille": 0.4,
+  "pk_debut": "020+650",
+  "pk_fin": "020+700",
+  "debut": [
+   -18605.4,
+   8896.1
+  ],
+  "fin": [
+   -18652.2,
+   8877.3
+  ]
+ },
+ {
+  "code_ligne": "325000",
+  "ligne": "Ligne d'Épinay-Villetaneuse au Tréport-Mers",
+  "voie": "325000-1-V2",
+  "type": "RAMPE",
+  "valeur_pour_mille": 11.0,
+  "pk_debut": "023+830",
+  "pk_fin": "024+100",
+  "debut": [
+   -2378.8,
+   20087.0
+  ],
+  "fin": [
+   -2369.9,
+   20346.8
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-4",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+465",
+  "debut": [
+   -48.0,
+   10.3
+  ],
+  "fin": [
+   126.0,
+   436.7
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-M",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "019+016",
+  "pk_fin": "019+626",
+  "debut": [
+   7659.5,
+   15478.0
+  ],
+  "fin": [
+   8099.8,
+   15901.4
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-M",
+  "type": "RAMPE",
+  "valeur_pour_mille": 2.0,
+  "pk_debut": "010+136",
+  "pk_fin": "010+180",
+  "debut": [
+   1352.6,
+   9236.6
+  ],
+  "fin": [
+   1380.0,
+   9265.7
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-19",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+745",
+  "debut": [
+   87.9,
+   17.1
+  ],
+  "fin": [
+   175.2,
+   716.6
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-1",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+258",
+  "pk_fin": "000+370",
+  "debut": [
+   38.5,
+   260.5
+  ],
+  "fin": [
+   92.9,
+   349.8
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-3",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+745",
+  "debut": [
+   -57.0,
+   13.4
+  ],
+  "fin": [
+   142.6,
+   715.2
+  ]
+ },
+ {
+  "code_ligne": "272000",
+  "ligne": "Ligne de Paris-Nord à Lille",
+  "voie": "272000-1-18",
+  "type": "ALIGNEMENT",
+  "valeur_pour_mille": 0.0,
+  "pk_debut": "000+000",
+  "pk_fin": "000+605",
+  "debut": [
+   78.1,
+   20.6
+  ],
+  "fin": [
+   178.5,
+   577.2
+  ]
+ }
+]
