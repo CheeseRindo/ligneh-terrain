@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       - name: Bibliotheques Python
-        run: pip install numpy scipy pillow shapely pyproj mapbox_earcut
+        run: pip install numpy scipy pillow shapely pyproj mapbox_earcut triangle matplotlib
 
       - name: Cache des telechargements (altitudes, relief, batiments)
         uses: actions/cache@v4

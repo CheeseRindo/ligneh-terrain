@@ -5,7 +5,7 @@ Pour chaque batiment a moins de MARGE m d'une voie :
   - hauteur : 75e centile du modele de surface LiDAR HD (MNS, 1 m) sur l'emprise, recoupe avec la BD TOPO
     (si l'ecart depasse 5 m ou 40 %, la hauteur BD TOPO est gardee).
 Codage (images PNG RGB, texel 0 = calibration (128, 64, 200)) :
-  mur  = 5 texels : x0 z0 x1 z1 (16 bits, dans la tuile), base, haut ((alt+100)*50), style
+  mur  = 5 texels : x0 z0 x1 z1 (16 bits, dans la tuile), base, haut au debut, haut a la fin ((alt+100)*50), style
   toit = 6 texels : 3 sommets (x, z, y sur 16 bits)
 Sortie : site/detail/detail_NN.png + "detail" = [tuile, image, debutMurs, nbMurs, debutToits, nbToits, ...] (debuts en texels)
 Donnees : IGN BD TOPO et LiDAR HD (Geoplateforme, Licence Ouverte Etalab 2.0).
@@ -153,66 +153,161 @@ def mesures(g):
     zb = z[bord[ys, xs]]
     return z[np.isfinite(z)], zb[np.isfinite(zb)]
 
-# ---------------------------------------------------------------- geometrie : murs et triangles de toit
+# ---------------------------------------------------------------- geometrie : murs et toits moules sur le LiDAR
+from scipy.ndimage import median_filter, distance_transform_edt
+from shapely.geometry import box as sbox
+from shapely.prepared import prep
+import os, time as _t
+TOL = 0.45                                   # ecart max (m) entre le toit simplifie et le LiDAR
+MOULE = 250.0                                # toits moules a moins de 250 m des voies, plats au-dela
+ESSAI = int(os.environ.get("DETAIL_ESSAI", "0"))   # > 0 : ne traite que ce nombre de tuiles (mesure)
+
 def u16(v): return int(min(max(round(v), 0), 65535))
+
+def grille(g):
+    """MNS (centres des cellules de 1 m) autour de l'emprise + masque des cellules dans l'emprise"""
+    minx, miny, maxx, maxy = g.bounds
+    x0, z0 = np.floor(minx) - 1, np.floor(miny) - 1
+    w, h = int(np.ceil(maxx - x0)) + 2, int(np.ceil(maxy - z0)) + 2
+    if w * h > 400000: return None
+    img = Image.new("L", (w, h), 0); dr = ImageDraw.Draw(img)
+    for p in (list(g.geoms) if g.geom_type == "MultiPolygon" else [g]):
+        dr.polygon([(x - x0, y - z0) for x, y in p.exterior.coords], fill=255)
+        for r in p.interiors: dr.polygon([(x - x0, y - z0) for x, y in r.coords], fill=0)
+    m = np.array(img) > 127
+    wx, wz = np.meshgrid(x0 + np.arange(w) + 0.5, z0 + np.arange(h) + 0.5)
+    bi, bj = np.floor(wx / BLOC).astype(int), np.floor(wz / BLOC).astype(int)
+    z = np.full((h, w), np.nan)
+    for key in set(zip(bi.ravel().tolist(), bj.ravel().tolist())):
+        sel = (bi == key[0]) & (bj == key[1])
+        a = mns(*key)
+        ix = np.clip(((wx[sel] - key[0] * BLOC) / RES).astype(int), 0, NB - 1); iz = np.clip(((wz[sel] - key[1] * BLOC) / RES).astype(int), 0, NB - 1)
+        z[sel] = a[iz, ix]
+    return x0, z0, z, m
+
+class Toit:
+    """relief du toit nettoye ; H(x, z) bilineaire, identique pour le toit et le haut des murs"""
+    def __init__(self, x0, z0, z):
+        self.x0, self.z0, self.z = x0, z0, z
+    def H(self, x, y):
+        gx = np.clip(x - self.x0 - 0.5, 0, self.z.shape[1] - 1.001); gz = np.clip(y - self.z0 - 0.5, 0, self.z.shape[0] - 1.001)
+        ix, iz = int(gx), int(gz); fx, fz = gx - ix, gz - iz
+        z = self.z
+        return float((z[iz, ix] * (1 - fx) + z[iz, ix + 1] * fx) * (1 - fz) + (z[iz + 1, ix] * (1 - fx) + z[iz + 1, ix + 1] * fx) * fz)
+
+import triangle as tr
+from matplotlib.tri import Triangulation, LinearTriInterpolator
+
+def toit_moule(g, toit, m, ox, oz, sortie):
+    """toit en triangles irreguliers : triangulation contrainte du contour, puis ajout des points de la grille LiDAR ou
+    le toit s'ecarte encore de plus de TOL (quelques points par passe), jusqu'a coller au relief mesure"""
+    polys = list(g.geoms) if g.geom_type == "MultiPolygon" else [g]
+    ys, xs = np.nonzero(m)
+    cx, cz = toit.x0 + xs + 0.5, toit.z0 + ys + 0.5          # centres des cellules dans l'emprise
+    cz_val = toit.z[ys, xs]
+    for p in polys:
+        sommets, segs, trous = [], [], []
+        for ring in [p.exterior] + list(p.interiors):
+            c = list(ring.coords)[:-1]
+            b0 = len(sommets)
+            sommets += c
+            segs += [(b0 + k, b0 + (k + 1) % len(c)) for k in range(len(c))]
+        for r in p.interiors:
+            trous.append(Polygon(r).representative_point().coords[0])
+        dans = np.array([p.contains(__import__("shapely").geometry.Point(x, y)) for x, y in zip(cx, cz)]) if len(polys) > 1 else np.ones(len(cx), bool)
+        px, pz, pv = cx[dans], cz[dans], cz_val[dans]
+        ajout = []
+        for passe in range(14):
+            pts = np.array(sommets + ajout, float)
+            d = {"vertices": pts, "segments": np.array(segs, int)}
+            if trous: d["holes"] = np.array(trous, float)
+            try: t = tr.triangulate(d, "pQ")
+            except Exception: return False
+            V, F = t["vertices"], t["triangles"]
+            if len(F) == 0: return False
+            hv = np.array([toit.H(x, y) for x, y in V])
+            if len(px) == 0: break
+            err = np.abs(LinearTriInterpolator(Triangulation(V[:, 0], V[:, 1], F), hv)(px, pz).filled(np.nan) - pv)
+            err = np.where(np.isfinite(err), err, 0)
+            if err.max() <= TOL: break
+            # jusqu'a 6 pires points par passe, espaces d'au moins 2 m
+            ordre = np.argsort(-err)
+            pris = []
+            for k in ordre[:200]:
+                if err[k] <= TOL or len(pris) >= 6: break
+                if all((px[k] - px[j]) ** 2 + (pz[k] - pz[j]) ** 2 > 4 for j in pris): pris.append(k)
+            ajout += [(px[k], pz[k]) for k in pris]
+        for a_, b_, c_ in F:
+            sortie.append([(V[q][0] - ox, V[q][1] - oz, hv[q]) for q in (a_, b_, c_)])
+    return True
+
 par_tuile = {}
-n_pente = n_plat = n_sans = 0
+n_moule = n_plat = n_sans = 0
+t0 = _t.time()
+tuiles_vues = []
 for key, g, hauteur, st in bats:
+    if ESSAI and key not in tuiles_vues:
+        if len(tuiles_vues) >= ESSAI: continue
+        tuiles_vues.append(key)
     i, j = key
     ox, oz = i * T, j * T
-    sols = [alt(x, y) for x, y in g.exterior.coords] if g.geom_type == "Polygon" else [alt(x, y) for p in g.geoms for x, y in p.exterior.coords]
+    sols = [alt(x, y) for p in (list(g.geoms) if g.geom_type == "MultiPolygon" else [g]) for x, y in p.exterior.coords]
     sols = [s for s in sols if s is not None]
     if not sols: continue
     base = min(sols) - 0.4
     sol = float(np.median(sols))
-    zall, zb = mesures(g)
-    # toits plats ; hauteur robuste : 75e centile du LiDAR sur l'emprise (le maximum attrape arbres, grues, antennes),
-    # recoupee avec la BD TOPO : si les deux divergent trop, la BD TOPO gagne
-    plat = True
     hb = hauteur if hauteur and hauteur > 1.5 else None
-    hl = None
-    if zall is not None and len(zall) > 8:
-        hl = float(np.percentile(zall, 75)) - sol
-        if hl < 2.0: hl = None
-    if hl is not None and (hb is None or abs(hl - hb) <= max(5.0, 0.4 * hb)):
-        haut = sol + hl; n_plat += 1
-    else:
+    gr = grille(g)
+    toit = None; haut = None
+    if gr is not None:
+        x0, z0, z, m = gr
+        dedans = z[m & np.isfinite(z)]
+        if len(dedans) > 8:
+            hl = float(np.percentile(dedans, 75)) - sol
+            if hl >= 2.0 and (hb is None or abs(hl - hb) <= max(5.0, 0.4 * hb)):
+                # nettoyage : arbres, antennes et grues ecretes, bruit lisse ; hors emprise = valeur interieure la plus proche
+                haut_max = sol + hl + 3.0
+                zz = np.clip(np.where(np.isfinite(z), z, sol + hl), sol + 2.0, haut_max)
+                zz[~m] = np.nan
+                if m.any():
+                    idx = distance_transform_edt(~m, return_distances=False, return_indices=True)
+                    zz = zz[idx[0], idx[1]]
+                zz = median_filter(zz, size=3, mode="nearest")
+                proche = voies.query([g.centroid.x, g.centroid.y])[0] <= MOULE      # toits moules seulement pres des voies
+                if not proche or np.percentile(zz[m], 95) - np.percentile(zz[m], 5) < 0.8:
+                    haut = sol + hl                                   # toit plat (terrasse)
+                else:
+                    toit = Toit(x0, z0, zz)
+    if toit is None and haut is None:
         haut = sol + (hb if hb is not None else 7.0); n_sans += 1
-    haut = min(haut, sol + 130.0)
-    gout = haut
+    elif toit is None: n_plat += 1
+    else: n_moule += 1
     murs, toits = par_tuile.setdefault(key, ([], []))
-    polys = list(g.geoms) if g.geom_type == "MultiPolygon" else [g]
-    for p in polys:
+    for p in (list(g.geoms) if g.geom_type == "MultiPolygon" else [g]):
         p = orient(p, 1.0)                    # contour exterieur dans le sens trigo : normale exterieure = (dz, -dx)
         for ring in [p.exterior] + list(p.interiors):
             c = list(ring.coords)
             for a, b in zip(c[:-1], c[1:]):
-                murs.append((a[0] - ox, a[1] - oz, b[0] - ox, b[1] - oz, base, gout, st))
-        if plat:
+                ha = toit.H(*a) if toit else haut; hbb = toit.H(*b) if toit else haut
+                murs.append((a[0] - ox, a[1] - oz, b[0] - ox, b[1] - oz, base, max(ha, base + 2.0), max(hbb, base + 2.0), st))
+        if toit is None:
             rings = [np.array(p.exterior.coords)[:-1]] + [np.array(r.coords)[:-1] for r in p.interiors]
             verts = np.concatenate(rings)
             ends = np.cumsum([len(r) for r in rings]).astype(np.uint32)
-            tri = earcut.triangulate_float64(verts, ends).reshape(-1, 3)
-            for t3 in tri:
+            for t3 in earcut.triangulate_float64(verts, ends).reshape(-1, 3):
                 toits.append([(verts[q][0] - ox, verts[q][1] - oz, haut) for q in t3])
-        else:
-            # toit a quatre pans : faitage sur le grand axe du rectangle minimal, raccourci d'une demi-largeur a chaque bout
-            r = np.array(g.minimum_rotated_rectangle.exterior.coords)[:4]
-            e1, e2 = r[1] - r[0], r[2] - r[1]
-            L, l = (e1, e2) if np.linalg.norm(e1) >= np.linalg.norm(e2) else (e2, e1)
-            cx, cy = r.mean(axis=0)
-            ax = L / np.linalg.norm(L)
-            demi = max(np.linalg.norm(L) / 2 - np.linalg.norm(l) / 2, 0.0)
-            R1, R2 = np.array([cx, cy]) - ax * demi, np.array([cx, cy]) + ax * demi
-            c = np.array(p.exterior.coords)[:-1]
-            for k in range(len(c)):
-                a, b = c[k], c[(k + 1) % len(c)]
-                ra = R1 if np.dot(a - [cx, cy], ax) < 0 else R2
-                rb = R1 if np.dot(b - [cx, cy], ax) < 0 else R2
-                toits.append([(a[0] - ox, a[1] - oz, gout), (b[0] - ox, b[1] - oz, gout), (rb[0] - ox, rb[1] - oz, haut)])
-                if not np.allclose(ra, rb):
-                    toits.append([(a[0] - ox, a[1] - oz, gout), (rb[0] - ox, rb[1] - oz, haut), (ra[0] - ox, ra[1] - oz, haut)])
-print(f"toits plats : {n_plat} a la hauteur LiDAR, {n_sans} a la hauteur BD TOPO")
+    if toit is not None and not toit_moule(g, toit, gr[3], ox, oz, toits):
+        # triangulation impossible : toit plat a la hauteur robuste (les murs gardent leur hauteur)
+        for p in (list(g.geoms) if g.geom_type == "MultiPolygon" else [g]):
+            rings = [np.array(p.exterior.coords)[:-1]] + [np.array(r.coords)[:-1] for r in p.interiors]
+            verts = np.concatenate(rings); ends = np.cumsum([len(r) for r in rings]).astype(np.uint32)
+            for t3 in earcut.triangulate_float64(verts, ends).reshape(-1, 3):
+                toits.append([(verts[q][0] - ox, verts[q][1] - oz, toit.H(*verts[q])) for q in t3])
+print(f"toits : {n_moule} moules sur le LiDAR, {n_plat} terrasses (LiDAR), {n_sans} plats a la hauteur BD TOPO ({_t.time() - t0:.0f} s)")
+if ESSAI:
+    for k in tuiles_vues:
+        print("  tuile", k, "murs", len(par_tuile[k][0]), "triangles de toit", len(par_tuile[k][1]))
+    raise SystemExit(0)
 
 # ---------------------------------------------------------------- images
 images, cur, used, index = [], None, 1, []
@@ -228,8 +323,9 @@ for key in sorted(par_tuile, key=lambda k: idx_tuile[k]):
     if cur is None or used + besoin > W * W:
         cur = nouvelle(); images.append(cur); used = 1
     dm = used
-    for x0, z0, x1, z1, b, h, st in murs:
-        by = octets([u16(x0 / T * 65535), u16(z0 / T * 65535), u16(x1 / T * 65535), u16(z1 / T * 65535), u16((b + 100) * 50), u16((h + 100) * 50)]) + [st, 0, 0]
+    for x0, z0, x1, z1, b, h0, h1, st in murs:
+        by = octets([u16(x0 / T * 65535), u16(z0 / T * 65535), u16(x1 / T * 65535), u16(z1 / T * 65535),
+                     u16((b + 100) * 50), u16((h0 + 100) * 50), u16((h1 + 100) * 50)]) + [st]
         cur[used:used + 5] = np.array(by, np.uint8).reshape(5, 3); used += 5
     dt = used
     for tri in toits:
