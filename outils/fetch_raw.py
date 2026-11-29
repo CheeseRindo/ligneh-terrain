@@ -13,8 +13,12 @@ H = pathlib.Path(__file__).parent
 RAW = H / "raw"; RAW.mkdir(exist_ok=True)
 FORCE = "--force" in sys.argv
 UA = {"User-Agent": "ligneH-vrchat-data/1.0 (open data)"}
-OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+# OSM France d'abord (souvent le moins charge), puis VK Maps, puis les serveurs historiques
+OVERPASS = ["https://overpass.openstreetmap.fr/api/interpreter",
+            "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+            "https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
             "https://overpass.private.coffee/api/interpreter"]
+DELAI_OVERPASS = 200       # s : un peu plus que le [timeout:180] des requetes, puis serveur suivant
 BBOX_H = "(48.8,1.9,49.4,2.7)"
 REL_H = f'relation["route"="train"]["ref"="H"]{BBOX_H}->.r;'
 SNCF = "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets"
@@ -52,14 +56,14 @@ for name, q in OSM.items():
     dst = RAW / name
     if dst.exists() and not FORCE: continue
     body = urllib.parse.urlencode({"data": q}).encode()
-    for essai in range(6 if not dst.exists() else 3):
+    for essai in range(2 * len(OVERPASS) if not dst.exists() else len(OVERPASS)):
         url = OVERPASS[essai % len(OVERPASS)]
         try:
-            b = get(url, body)
+            b = get(url, body, timeout=DELAI_OVERPASS)
             if ok_json(b): dst.write_bytes(b); print("OSM ", name, len(b) // 1024, "Ko"); break
             raise IOError(b[:200])
         except Exception as e:
-            print("  nouvel essai", name, url, str(e)[:120]); time.sleep(10 + 15 * essai)
+            print("  nouvel essai", name, url, str(e)[:120]); time.sleep(5 if essai < len(OVERPASS) else 30)
     else:
         if not dst.exists(): raise SystemExit("echec " + name)
         print("  Overpass indisponible : copie de secours gardee pour", name)
