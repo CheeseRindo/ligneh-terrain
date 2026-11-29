@@ -1,10 +1,9 @@
 """Batiments detailles pres des voies : vraies emprises BD TOPO (cours comprises) et toits mesures par le LiDAR HD IGN.
 
 Pour chaque batiment a moins de MARGE m d'une voie :
-  - emprise simplifiee a 0,5 m (murs = aretes, cours interieures comprises) ;
-  - modele de surface LiDAR HD (MNS, 1 m) sur l'emprise : hauteur du toit (p95) et de la gouttiere (p15 du bord) ;
-    toit plat si l'ecart < 1,2 m, sinon toit a quatre pans (faitage sur le grand axe du rectangle minimal) ;
-    sans LiDAR : hauteur BD TOPO, toit plat.
+  - emprise simplifiee a 0,5 m (murs = aretes, cours interieures comprises), toit plat ;
+  - hauteur : 75e centile du modele de surface LiDAR HD (MNS, 1 m) sur l'emprise, recoupe avec la BD TOPO
+    (si l'ecart depasse 5 m ou 40 %, la hauteur BD TOPO est gardee).
 Codage (images PNG RGB, texel 0 = calibration (128, 64, 200)) :
   mur  = 5 texels : x0 z0 x1 z1 (16 bits, dans la tuile), base, haut ((alt+100)*50), style
   toit = 6 texels : 3 sommets (x, z, y sur 16 bits)
@@ -167,19 +166,20 @@ for key, g, hauteur, st in bats:
     base = min(sols) - 0.4
     sol = float(np.median(sols))
     zall, zb = mesures(g)
+    # toits plats ; hauteur robuste : 75e centile du LiDAR sur l'emprise (le maximum attrape arbres, grues, antennes),
+    # recoupee avec la BD TOPO : si les deux divergent trop, la BD TOPO gagne
     plat = True
-    if zall is not None and len(zall) > 8 and np.nanpercentile(zall, 95) > sol + 2.0:
-        haut = float(np.percentile(zall, 95)); gout = float(np.percentile(zb, 15)) if len(zb) > 4 else haut
-        gout = max(gout, sol + 2.0)
-        r = g.minimum_rotated_rectangle
-        rect = g.area / max(r.area, 1)
-        if haut - gout > 1.2 and g.area < 600 and rect > 0.75 and g.geom_type == "Polygon" and not g.interiors:
-            plat = False; n_pente += 1
-        else:
-            gout = haut; n_plat += 1
+    hb = hauteur if hauteur and hauteur > 1.5 else None
+    hl = None
+    if zall is not None and len(zall) > 8:
+        hl = float(np.percentile(zall, 75)) - sol
+        if hl < 2.0: hl = None
+    if hl is not None and (hb is None or abs(hl - hb) <= max(5.0, 0.4 * hb)):
+        haut = sol + hl; n_plat += 1
     else:
-        hb = hauteur if hauteur and hauteur > 1.5 else 7.0
-        haut = gout = sol + hb; n_sans += 1
+        haut = sol + (hb if hb is not None else 7.0); n_sans += 1
+    haut = min(haut, sol + 130.0)
+    gout = haut
     murs, toits = par_tuile.setdefault(key, ([], []))
     polys = list(g.geoms) if g.geom_type == "MultiPolygon" else [g]
     for p in polys:
@@ -212,7 +212,7 @@ for key, g, hauteur, st in bats:
                 toits.append([(a[0] - ox, a[1] - oz, gout), (b[0] - ox, b[1] - oz, gout), (rb[0] - ox, rb[1] - oz, haut)])
                 if not np.allclose(ra, rb):
                     toits.append([(a[0] - ox, a[1] - oz, gout), (rb[0] - ox, rb[1] - oz, haut), (ra[0] - ox, ra[1] - oz, haut)])
-print(f"toits : {n_pente} en pente, {n_plat} plats (LiDAR), {n_sans} sans LiDAR")
+print(f"toits plats : {n_plat} a la hauteur LiDAR, {n_sans} a la hauteur BD TOPO")
 
 # ---------------------------------------------------------------- images
 images, cur, used, index = [], None, 1, []
