@@ -266,13 +266,13 @@ for key, g, hauteur, st in bats:
             hl = float(np.percentile(dedans, 75)) - sol
             if hl >= 2.0 and (hb is None or abs(hl - hb) <= max(5.0, 0.4 * hb)):
                 # nettoyage : arbres, antennes et grues ecretes, bruit lisse ; hors emprise = valeur interieure la plus proche
-                haut_max = sol + hl + 3.0
+                haut_max = min(float(np.percentile(dedans, 90)), sol + hl + 1.5)       # arbres, antennes, cheminees ecretes
                 zz = np.clip(np.where(np.isfinite(z), z, sol + hl), sol + 2.0, haut_max)
                 zz[~m] = np.nan
                 if m.any():
                     idx = distance_transform_edt(~m, return_distances=False, return_indices=True)
                     zz = zz[idx[0], idx[1]]
-                zz = median_filter(zz, size=3, mode="nearest")
+                zz = median_filter(zz, size=5, mode="nearest")                         # bruit du LiDAR lisse
                 proche = voies.query([g.centroid.x, g.centroid.y])[0] <= MOULE      # toits moules seulement pres des voies
                 if not proche or np.percentile(zz[m], 95) - np.percentile(zz[m], 5) < 0.8:
                     haut = sol + hl                                   # toit plat (terrasse)
