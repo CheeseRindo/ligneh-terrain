@@ -62,6 +62,9 @@ for L in lines:
     for k in range(0, len(c) - 1, 8):
         segs.append(LineString(c[k:k + 9]))
 tree = STRtree(segs)
+from scipy.spatial import cKDTree
+voies_pts = cKDTree(np.concatenate([np.array(t["points"])[:, [0, 2]] for t in V["tracks"] if len(t["points"]) > 1]))
+DETAIL = 400.0                       # meme marge que build_batiments_detail.py
 
 # ---------------------------------------------------------------- telechargement WFS par tuile
 WFS = "https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature&TYPENAMES=BDTOPO_V3:batiment" \
@@ -137,7 +140,9 @@ for t in META["tiles"]:
         base = min(hs) - 0.4
         hb = hauteur if hauteur and hauteur > 1.5 else (3.0 if nature.startswith("Indiff") and g.area < 40 else 7.0)
         top = hs[-1] + min(hb, 250.0)
-        recs.append((c.x - i * T, c.y - j * T, w, l, ang, base, top, style(nature, usage, hb, int(c.x * 7 + c.y * 13))))
+        st = style(nature, usage, hb, int(c.x * 7 + c.y * 13))
+        if voies_pts.query([c.x, c.y])[0] <= DETAIL: st |= 128     # existe aussi en version detaillee (build_batiments_detail.py)
+        recs.append((c.x - i * T, c.y - j * T, w, l, ang, base, top, st))
     recs_by_tile[(i, j)] = recs
 
 # ---------------------------------------------------------------- images

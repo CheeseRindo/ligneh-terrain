@@ -1,5 +1,6 @@
 outils/raw/terrain/
 outils/raw/batiments/
 outils/raw/vegetation/
+outils/raw/lidar/
 outils/out/
 outils/__pycache__/
