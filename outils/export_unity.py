@@ -10,7 +10,7 @@ for t in V["tracks"]:
     out["tracks"].append({"id": t["id"], "codeLigne": t["code_ligne"], "voie": t["voie"],
         "codeVoie": t["code_voie"], "pkDebut": t["pk_debut"] or "", "pkFin": t["pk_fin"] or "",
         "lengthM": t["length_m"], "points": [c for p in t["points"] for c in p],
-        "bridges": flat(t["bridges"]), "tunnels": flat(t["tunnels"]), "vmax": flat(t["vmax_runs"])})
+        "bridges": flat(t["bridges"]), "tunnels": flat(t["tunnels"]), "covered": flat(t.get("covered", [])), "vmax": flat(t["vmax_runs"])})
 for g in G["gares"]:
     out["stations"].append({"name": g["name"], "x": g["x"], "z": g["z"], "yTerrain": g["y_terrain"]})
 dst = DATA / "ligne_h_unity.json"

@@ -157,13 +157,14 @@ json.dump(cache, open(cache_f, "w"))
 
 # ---------------------------------------------------------------- profil en long
 def is_bridge(t): return bool(t) and (t.get("bridge") not in (None, "no"))
-def is_tunnel(t): return bool(t) and (t.get("tunnel") not in (None, "no") or t.get("covered") == "yes")
+def is_tunnel(t): return bool(t) and t.get("tunnel") not in (None, "no")
+def is_covered(t): return bool(t) and t.get("covered") == "yes" and t.get("tunnel") in (None, "no")   # halles de gare
 
 for t in tracks:
     z = np.array([cache[key(*q)] for q in t["ll"]], dtype=float)
     raw = z.copy()
     z[z < -100] = np.nan                       # valeurs "pas de donnee" de l'IGN
-    art = np.array([is_bridge(g) or is_tunnel(g) for g in t["tags"]])
+    art = np.array([is_bridge(g) or is_tunnel(g) or is_covered(g) for g in t["tags"]])
     z[art] = np.nan                            # ponts / tunnels : on ignore le terrain
     idx = np.arange(len(z))
     ok = ~np.isnan(z)
@@ -179,6 +180,7 @@ for t in tracks:
     t["z_terrain"] = raw
     t["bridge"] = [is_bridge(g) for g in t["tags"]]
     t["tunnel"] = [is_tunnel(g) for g in t["tags"]]
+    t["covered"] = [is_covered(g) for g in t["tags"]]
     t["vmax"] = [int(str(g.get("maxspeed", "0")).split(";")[0]) if g and str(g.get("maxspeed", "")).split(";")[0].isdigit() else 0
                  for g in t["tags"]]
 
@@ -262,7 +264,7 @@ for n, t in enumerate(tracks):
         "id": n, "code_ligne": t["code_ligne"], "voie": t["voie"], "code_voie": t["code_voie"],
         "type_voie": t["type_voie"], "pk_debut": t["pk_debut"], "pk_fin": t["pk_fin"],
         "length_m": round(len(pts) * STEP), "points": pts,
-        "bridges": runs(t["bridge"]), "tunnels": runs(t["tunnel"]), "vmax_runs": speed_runs(t["vmax"])})
+        "bridges": runs(t["bridge"]), "tunnels": runs(t["tunnel"]), "covered": runs(t["covered"]), "vmax_runs": speed_runs(t["vmax"])})
     gj["features"].append({"type": "Feature",
         "properties": {"id": n, "code_ligne": t["code_ligne"], "voie": t["voie"]},
         "geometry": {"type": "LineString",

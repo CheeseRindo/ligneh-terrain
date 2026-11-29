@@ -45,8 +45,8 @@ tiles = set()
 for t in V["tracks"]:
     p = np.array(t["points"], dtype=float)
     skip = np.zeros(len(p), bool)
-    # ponts : le relief reste naturel dessous ; les sections "couvertes" (halles de gare, Paris-Nord) sont aplanies
-    for a, b in t["bridges"]:
+    # ponts et vrais tunnels : le relief reste naturel (dessous / dessus) ; les halles de gare ("covered") sont aplanies
+    for a, b in t["bridges"] + t["tunnels"]:
         skip[max(0, a - 2): b + 3] = True
     for x, y, z in p[::4]:
         for i in range(int(np.floor((x - MARGE) / TILE)), int(np.floor((x + MARGE) / TILE)) + 1):
