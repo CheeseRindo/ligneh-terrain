@@ -48,14 +48,14 @@ jobs:
           PYTHONIOENCODING: utf-8
         run: |
           # chaque mois : nouvelles donnees OSM / SNCF (copie de secours si serveur indisponible) et IGN
-          rm -rf raw/terrain raw/batiments
+          rm -rf raw/terrain raw/batiments raw/vegetation
           python construire_tout.py ${{ (github.event_name == 'schedule' || inputs.force) && '--force' || '' }}
 
       - name: Publier
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A hauteurs photos batiments donnees terrain.json index.html .nojekyll outils/raw
+          git add -A hauteurs photos batiments hd arbres donnees terrain.json index.html .nojekyll outils/raw
           if git diff --cached --quiet; then
             echo "Aucun changement."
           else

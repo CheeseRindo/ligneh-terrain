@@ -4,7 +4,7 @@
   2. build_ligne_h.py        voies + altitudes IGN (out/)
   3. lisser_cassures.py, export_unity.py
   4. itineraire, signaux, aiguillages (Paris-Nord -> Pontoise, relation OSM 7747971)
-  5. build_terrain.py, build_batiments.py (site)
+  5. build_terrain.py, build_batiments.py, build_hd.py, build_arbres.py (site)
   6. copie des JSON dans SITE/donnees/ (lus par le monde pendant le jeu)
 
 Usage : python construire_tout.py [--force]   (--force : retelecharge OSM et SNCF)
@@ -32,6 +32,8 @@ for rel, code in ITINERAIRES:
     run("build_aiguillages.py", code)
 run("build_terrain.py")
 run("build_batiments.py")
+run("build_hd.py")
+run("build_arbres.py")
 
 # donnees de la ligne publiees avec le site
 for f in (H / "out").glob("ligne_h_*.json"):

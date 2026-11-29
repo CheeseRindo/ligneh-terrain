@@ -4,6 +4,7 @@ Produit un site statique (dossier site_terrain/, a publier sur GitHub Pages) :
   hauteurs/atlas_NN.png   relief IGN RGE ALTI, 16 tuiles de 2048 m par image (511 x 511 echantillons par tuile dans une case
                           de 512 px, pas de 4,016 m, pixel de calibration (128, 64, 200) au coin haut-droit de la case, bords partages avec les tuiles voisines), altitude codee sur 24 bits :
                           cm = (alt + 100) * 100  ->  R = cm >> 16, G = (cm >> 8) & 255, B = cm & 255
+                          bit 7 du rouge (128) : eau (BD TOPO surface_hydrographique, permanente, en surface)
   photos/T_i_j.jpg        orthophoto IGN BD ORTHO, 2048 x 2048 px (1 m/px) par tuile
   terrain.json            liste des tuiles (aussi copiee dans Assets/LigneH/Data/terrain_ligne_h.json)
 
@@ -16,7 +17,7 @@ Usage : python build_terrain.py [marge_m=1500]   puis  python build_batiments.py
 import json, sys, pathlib, urllib.request, concurrent.futures as cf, time
 from chemins import DATA, SITE
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy.spatial import cKDTree
 
 H = pathlib.Path(__file__).parent
@@ -79,6 +80,39 @@ def fetch(url, dst):
 def l93(i, j):
     return OX + i * TILE, OY + j * TILE
 
+WFS_EAU = ("https://data.geopf.fr/wfs/ows?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetFeature"
+           "&TYPENAMES=BDTOPO_V3:surface_hydrographique&SRSNAME=EPSG:2154&OUTPUTFORMAT=application/json&COUNT=5000"
+           "&PROPERTYNAME=geometrie,persistance,position_par_rapport_au_sol")
+
+def fetch_eau(i, j):
+    dst = RAW / f"E_{i}_{j}.json"
+    if dst.exists(): return
+    x0, y0 = l93(i, j)
+    for essai in range(10):
+        try:
+            d = json.loads(urllib.request.urlopen(urllib.request.Request(
+                f"{WFS_EAU}&BBOX={x0},{y0},{x0 + TILE},{y0 + TILE},EPSG:2154", headers={"User-Agent": "ligneH-terrain/1.0"}), timeout=120).read())
+            polys = []
+            for f in d["features"]:
+                pr = f["properties"]
+                if pr.get("persistance") not in (None, "Permanent") or str(pr.get("position_par_rapport_au_sol", "0")) not in ("0", "None"): continue
+                g = f["geometry"]
+                for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]):
+                    polys.append([[(c[0], c[1]) for c in ring] for ring in poly])
+            dst.write_text(json.dumps(polys)); return
+        except Exception as e:
+            print("  nouvel essai eau", i, j, e); time.sleep(10 + 15 * essai)     # 429 : le service IGN limite le debit
+    raise SystemExit(f"echec eau {i} {j}")                                        # jamais un masque vide par erreur
+
+def masque_eau(i, j):
+    x0, y0 = l93(i, j)
+    img = Image.new("L", (N, N), 0); dr = ImageDraw.Draw(img)
+    for poly in json.loads((RAW / f"E_{i}_{j}.json").read_text()):
+        for k, ring in enumerate(poly):
+            pts = [((x - x0) / STEP, (y - y0) / STEP) for x, y in ring]
+            if len(pts) >= 3: dr.polygon(pts, fill=255 if k == 0 else 0)
+    return np.array(img) > 127                           # ligne 0 = sud (comme le relief)
+
 def job(t):
     i, j = t
     x0, y0 = l93(i, j)
@@ -91,6 +125,9 @@ def job(t):
 with cf.ThreadPoolExecutor(4) as ex:
     for k, _ in enumerate(ex.map(job, tiles)):
         if k % 20 == 0: print(f"  telechargement {k + 1}/{len(tiles)}")
+for k, (i, j) in enumerate(tiles):                   # surfaces d'eau : une requete a la fois (debit limite par l'IGN)
+    if not (RAW / f"E_{i}_{j}.json").exists(): fetch_eau(i, j); time.sleep(0.3)
+    if k % 40 == 0: print(f"  eau {k + 1}/{len(tiles)}", flush=True)
 
 # ---------------------------------------------------------------- relief cale sous les voies, encodage, atlas
 def relief(i, j):
@@ -123,6 +160,7 @@ for n, (i, j) in enumerate(tiles):
     a = relief(i, j)
     cm = np.clip(np.round((a + 100.0) * 100.0), 0, 2 ** 24 - 1).astype(np.int64)
     rgb = np.stack([(cm >> 16) & 255, (cm >> 8) & 255, cm & 255], -1).astype(np.uint8)
+    rgb[masque_eau(i, j), 0] |= 128                       # eau
     # image : ligne du haut = nord ; dans l'atlas la cellule (cx, cy) part du bas (v croissant vers le nord)
     A = atlases[at]
     r1 = A.shape[0] - cy * CELL

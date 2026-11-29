@@ -33,6 +33,7 @@ OSM = {
                           'way(bn.s)["railway"="rail"];out body;',
     "osm_signaux_zone.json": f'[out:json][timeout:180];{REL_H}way(r.r)->.w;node(around.w:25)["railway"="signal"]->.s;'
                              '.s out body;way(bn.s)["railway"~"rail|light_rail"];out body;',
+    "osm_arbres.json": f'[out:json][timeout:240];{REL_H}way(r.r)->.w;node(around.w:600)["natural"="tree"];out skel qt;',
     "osm_aiguillages.json": f'[out:json][timeout:120];{REL_H}way(r.r)->.w;node(around.w:15)["railway"~"switch|railway_crossing"];out body;',
 }
 SNCF_FILES = {
