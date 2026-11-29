@@ -46,6 +46,12 @@ def xy(g):
 quais = []
 for e in el:
     t = e.get("tags", {})
+    # quais souterrains (RER sous Paris-Nord) : pas a la surface, pas sur nos voies
+    if t.get("tunnel") == "yes" or t.get("location") == "underground": continue
+    try:
+        if float(str(t.get("level", "0")).split(";")[0]) <= -2: continue
+    except ValueError:
+        pass
     try:
         if e["type"] == "way" and len(e["geometry"]) >= 4 and e["geometry"][0] == e["geometry"][-1]:
             poly = Polygon(xy(e["geometry"]))
@@ -67,6 +73,19 @@ for e in el:
     if not (0.3 <= h <= 1.2): h = 0.92
     quais.append((poly, h, t.get("ref", ""), t.get("name", ""), t.get("shelter") == "yes"))
 print(f"{len(quais)} quais OSM")
+# un meme quai est parfois dessine deux fois (chemin + relation multipolygone) : on fusionne ceux qui se recouvrent
+quais.sort(key=lambda q: -q[0].area)
+fusion = []
+for poly, h, ref, nom, abri in quais:
+    for k, (p0, h0, r0, n0, a0) in enumerate(fusion):
+        if p0.intersects(poly) and p0.intersection(poly).area > 0.3 * min(p0.area, poly.area):
+            u = p0.union(poly)
+            if isinstance(u, MultiPolygon): u = max(u.geoms, key=lambda g: g.area)
+            fusion[k] = (u, h0, r0 or ref, n0 or nom, a0 or abri); break
+    else:
+        fusion.append((poly, h, ref, nom, abri))
+print(f"  {len(quais) - len(fusion)} doublons fusionnes")
+quais = fusion
 
 # ---------------------------------------------------------------- gares (nom du quai)
 gares = [(g["x"], g["z"], g["name"]) for g in G]

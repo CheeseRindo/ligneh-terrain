@@ -35,6 +35,8 @@ OSM = {
                              '.s out body;way(bn.s)["railway"~"rail|light_rail"];out body;',
     "osm_arbres.json": f'[out:json][timeout:240];{REL_H}way(r.r)->.w;node(around.w:600)["natural"="tree"];out skel qt;',
     "osm_quais.json": f'[out:json][timeout:180];{REL_H}way(r.r)->.w;(way(around.w:40)["railway"="platform"];way(around.w:40)["public_transport"="platform"]["train"="yes"];relation(around.w:40)["railway"="platform"];);out body geom;',
+    # voies OSM detaillees de la gare de Paris-Nord (les voies SNCF y sont schematiques) : recaler_gares.py
+    "osm_rails_gares.json": '[out:json][timeout:120];way(around:700,48.8832,2.3577)["railway"="rail"];out body geom;',
     "osm_aiguillages.json": f'[out:json][timeout:120];{REL_H}way(r.r)->.w;node(around.w:15)["railway"~"switch|railway_crossing"];out body;',
 }
 SNCF_FILES = {

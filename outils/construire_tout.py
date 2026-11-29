@@ -1,7 +1,7 @@
 """Reconstruit toutes les donnees de la ligne H, de bout en bout (utilise par la GitHub Action).
 
   1. fetch_raw.py            OSM + SNCF (raw/)
-  2. build_ligne_h.py        voies + altitudes IGN (out/)
+  2. build_ligne_h.py        voies + altitudes IGN (out/), recaler_gares.py (voies de Paris-Nord sur OSM)
   3. lisser_cassures.py, export_unity.py
   4. itineraire, signaux, aiguillages (Paris-Nord -> Pontoise, relation OSM 7747971)
   5. build_terrain.py, build_batiments.py, build_batiments_detail.py, build_hd.py, build_arbres.py (site)
@@ -24,6 +24,7 @@ def run(*args):
 
 run("fetch_raw.py", *(["--force"] if "--force" in sys.argv else []))
 run("build_ligne_h.py")
+run("recaler_gares.py")
 run("lisser_cassures.py")
 run("export_unity.py")
 for rel, code in ITINERAIRES:
