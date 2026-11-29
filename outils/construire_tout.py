@@ -30,6 +30,7 @@ for rel, code in ITINERAIRES:
     run("build_itineraire.py", rel, code)
     run("build_signaux.py", code)
     run("build_aiguillages.py", code)
+run("build_quais.py")
 run("build_terrain.py")
 run("build_batiments.py")
 run("build_batiments_detail.py")
