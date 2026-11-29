@@ -65,7 +65,7 @@ for e in el:
     try: h = float(str(t.get("height", "0.92")).replace(",", ".").split(";")[0])
     except ValueError: h = 0.92
     if not (0.3 <= h <= 1.2): h = 0.92
-    quais.append((poly, h, t.get("ref", ""), t.get("name", "")))
+    quais.append((poly, h, t.get("ref", ""), t.get("name", ""), t.get("shelter") == "yes"))
 print(f"{len(quais)} quais OSM")
 
 # ---------------------------------------------------------------- gares (nom du quai)
@@ -84,7 +84,15 @@ def cote_quai(ligne, poly):
     return 1 if (c.x - a.x) * (-dz) + (c.y - a.y) * dx < 0 else -1   # droite = (dz, -dx)
 
 sortie, bandes_tot = [], 0
-for poly, h, ref, nom in quais:
+# itineraire (tableaux d'arret, ecrans) : chemin un point tous les 2 m, arrets = centre de la rame
+IT = json.load(open(DATA / "itineraire_OPOC.json", encoding="utf-8"))
+ipts = np.array(IT["points"], float).reshape(-1, 3); isp = IT["spacing"]
+iligne = LineString(ipts[:, [0, 2]])
+def ipos(sv):
+    f = min(max(sv / isp, 0), len(ipts) - 1.001); i = int(f); return ipts[i] + (ipts[i + 1] - ipts[i]) * (f - i)
+LONGUEUR_RAME = 113.1
+polys_finaux = []
+for poly, h, ref, nom, abri in quais:
     proches = [lignes[k] for k in arbre.query(poly, predicate="dwithin", distance=3.5)]
     if not proches: continue
     p2 = poly
@@ -151,11 +159,58 @@ for poly, h, ref, nom in quais:
         for (x0, z0), (x1, z1) in zip(c[:-1], c[1:]):
             y0, y1 = alt_voie(x0, z0) + RAIL + h, alt_voie(x1, z1) + RAIL + h
             cotes += [round(v, 3) for v in (x0, y0, z0, x1, y1, z1, x1, y1 - h - 0.8, z1, x0, y0 - h - 0.8, z0)]
+    polys_finaux.append((p2, h))
+    # ecran au milieu du quai, abris si OSM les indique (quai assez large)
+    seg0, cote0 = bords[0]
+    larg = p2.area / max(seg0.length, 1)
+    axe_e = seg0.parallel_offset(BORD + min(2.4, max(larg / 2, 1.0)), "left" if cote0 < 0 else "right")
+    if axe_e.geom_type == "MultiLineString": axe_e = max(axe_e.geoms, key=lambda g: g.length)
+    if not axe_e.is_empty and axe_e.length > 10:
+        m = axe_e.interpolate(0.5, normalized=True); m2 = axe_e.interpolate(min(axe_e.length * 0.5 + 1, axe_e.length))
+        cap = math.degrees(math.atan2(m2.x - m.x, m2.y - m.y))
+        arret = -1
+        if iligne.distance(m) < 15:
+            si = iligne.project(m)
+            d = [abs(si - x) for x in IT["stopS"]]
+            if min(d) < 250: arret = int(np.argmin(d))
+        equip.append(["ecran", round(m.x, 2), round(alt_voie(m.x, m.y) + RAIL + h, 2), round(m.y, 2), round(cap, 1), arret])
+        if abri and larg >= 4.0:
+            dec_abri = BORD + min(larg - 1.0, 3.6)
+            axe_a = seg0.parallel_offset(dec_abri, "left" if cote0 < 0 else "right")
+            if axe_a.geom_type == "MultiLineString": axe_a = max(axe_a.geoms, key=lambda g: g.length)
+            for f in ([0.4, 0.62] if axe_a.length > 150 else [0.45]):
+                a = axe_a.interpolate(f, normalized=True); a2 = axe_a.interpolate(min(axe_a.length * f + 1, axe_a.length))
+                if not p2.buffer(0.2).contains(a): continue
+                capa = math.degrees(math.atan2(a2.x - a.x, a2.y - a.y))
+                # dos de l'abri cote exterieur du quai : on indique le cote de la voie (+1 droite / -1 gauche du cap)
+                equip.append(["abri", round(a.x, 2), round(alt_voie(a.x, a.y) + RAIL + h, 2), round(a.y, 2), round(capa, 1), 1 if cote0 > 0 else -1])
     sortie.append({"gare": gare_proche(p2.centroid), "ref": ref or nom, "hauteur": h, "cotes": cotes,
                    "v": [round(c, 3) for (x, z), y in zip(verts, ys) for c in (x, y, z)], "t": tri.ravel().tolist(),
                    "bandes": bandes, "equipements": equip})
 
-json.dump({"quais": sortie}, open(DATA / "quais.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+# tableaux d'arret : tete d'une Z 50000 arretee (centre de la rame au droit de l'arret + demi-rame + 1,5 m), sur le quai
+tableaux = []
+for k, sc in enumerate(IT["stopS"]):
+    trouve = False
+    for recul in (0, 5, 10, 15, 20):                               # le quai peut finir juste avant la tete du train
+        st = sc + LONGUEUR_RAME / 2 + 1.5 - recul
+        P = ipos(st); Q = ipos(st + 2)
+        fx, fz = Q[0] - P[0], Q[2] - P[2]; n = math.hypot(fx, fz) or 1; fx, fz = fx / n, fz / n
+        rx, rz = fz, -fx                                            # droite du sens de marche
+        for dist in (2.3, 3.0):
+            for cote in (1, -1):
+                x, z = P[0] + rx * cote * dist, P[2] + rz * cote * dist
+                dedans = [hh for pp, hh in polys_finaux if pp.contains(Point(x, z))]
+                if dedans:
+                    cap = math.degrees(math.atan2(fx, fz))
+                    tableaux.append([round(x, 2), round(float(P[1]) + RAIL + dedans[0], 2), round(z, 2), round(cap, 1), cote, IT["stopNames"][k]])
+                    trouve = True; break
+            if trouve: break
+        if trouve: break
+    if not trouve: print("  pas de quai a la tete du train :", IT["stopNames"][k])
+print(f"{len(tableaux)} tableaux d'arret sur {len(IT['stopS'])} arrets")
+
+json.dump({"quais": sortie, "tableaux": tableaux}, open(DATA / "quais.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(f"{len(sortie)} quais, {sum(len(q['t']) // 3 for q in sortie)} triangles, {bandes_tot} bandes blanches, "
       f"{sum(1 for q in sortie for e in q['equipements'] if e[0] == 'lampadaire')} lampadaires, "
       f"{sum(1 for q in sortie for e in q['equipements'] if e[0] == 'panneau')} panneaux")
