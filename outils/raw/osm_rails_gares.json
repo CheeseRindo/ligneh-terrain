@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.7 375dc00a",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-29T20:36:51Z",
+    "timestamp_osm_base": "2026-12-01T20:13:52Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -27114,6 +27114,7 @@
     "electrified": "contact_line",
     "frequency": "50",
     "gauge": "1435",
+    "level": "0",
     "maxspeed": "60",
     "name": "Voie 3",
     "official_name": "Ligne de Paris-Est à Charles-de-Gaulle",
@@ -27153,6 +27154,7 @@
     "electrified": "contact_line",
     "frequency": "50",
     "gauge": "1435",
+    "level": "0",
     "maxspeed": "60",
     "name": "Voie 2",
     "official_name": "Ligne de Paris-Est à Charles-de-Gaulle",
